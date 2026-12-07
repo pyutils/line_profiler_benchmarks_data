@@ -1,0 +1,864 @@
+{
+  "cells": [
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 3,
+        "ok": 17,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_49_42.801934_00_00-c7153566214372d7-8106fda23d3248898613dac0c4aeb931.json",
+      "id": "4ba73f20f004af3c",
+      "python": 0,
+      "run_id": "8106fda23d3248898613dac0c4aeb931",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_49_55.886238_00_00-c7153566214372d7-4d194f84320e4b81b810650aa43bab1f.json",
+      "id": "b7f4e6f1e007b4e7",
+      "python": 1,
+      "run_id": "4d194f84320e4b81b810650aa43bab1f",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 17,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_50_09.091093_00_00-c7153566214372d7-d821813027e440288d93edc1f28ffb71.json",
+      "id": "237cabb8dadcd37e",
+      "python": 2,
+      "run_id": "d821813027e440288d93edc1f28ffb71",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "840e08694b95ff41",
+      "python": 3,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "6f07a046344cd3cd",
+      "python": 4,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 3,
+        "ok": 17,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_50_23.861475_00_00-a646bf0f9ab3d152-a9d57cd9d6784e448fbfef81b5acbf6e.json",
+      "id": "0ff974bd56e63070",
+      "python": 0,
+      "run_id": "a9d57cd9d6784e448fbfef81b5acbf6e",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_50_36.801051_00_00-a646bf0f9ab3d152-a04411f226f745bbbd417710c6c386cb.json",
+      "id": "c3cf1583e774caeb",
+      "python": 1,
+      "run_id": "a04411f226f745bbbd417710c6c386cb",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 17,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_50_50.439586_00_00-a646bf0f9ab3d152-5e957c1b8af946a49981e8b037107c15.json",
+      "id": "17a15fd16a60930a",
+      "python": 2,
+      "run_id": "5e957c1b8af946a49981e8b037107c15",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 3,
+        "ok": 17,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_51_05.633654_00_00-a646bf0f9ab3d152-49ab859bf26b40cbbc2d7f068445faea.json",
+      "id": "b1d07176bae838a4",
+      "python": 3,
+      "run_id": "49ab859bf26b40cbbc2d7f068445faea",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "215f7199edc6c4c3",
+      "python": 4,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_51_25.266921_00_00-8929fcd3c7cfe70d-89193d87df8647f093dea3112fde9e8f.json",
+      "id": "d2dd21f4d76dfae1",
+      "python": 0,
+      "run_id": "89193d87df8647f093dea3112fde9e8f",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_51_43.564709_00_00-8929fcd3c7cfe70d-77e231f859fe491486e0c9bbb4787149.json",
+      "id": "4eef31faaaf45f4d",
+      "python": 1,
+      "run_id": "77e231f859fe491486e0c9bbb4787149",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 13,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_52_01.048489_00_00-8929fcd3c7cfe70d-2e93a21d5d6e4f3b99cdc3ef1f2b8561.json",
+      "id": "9d41401bedefd139",
+      "python": 2,
+      "run_id": "2e93a21d5d6e4f3b99cdc3ef1f2b8561",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_52_19.205217_00_00-8929fcd3c7cfe70d-0d3a83cdf60042e5a914d00de4bed727.json",
+      "id": "e5e0047445200d6e",
+      "python": 3,
+      "run_id": "0d3a83cdf60042e5a914d00de4bed727",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_52_39.552095_00_00-8929fcd3c7cfe70d-b94a1c41a60342dbabacb1fee7be59d2.json",
+      "id": "7cb2370346e92ffc",
+      "python": 4,
+      "run_id": "b94a1c41a60342dbabacb1fee7be59d2",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_53_00.767563_00_00-d3400d7f458bc1e1-434812e7db74435ab0ea31dbce461025.json",
+      "id": "b35676087fb56403",
+      "python": 0,
+      "run_id": "434812e7db74435ab0ea31dbce461025",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_53_18.634249_00_00-d3400d7f458bc1e1-1ae384d5e85b4749873f08d95ef506f5.json",
+      "id": "6793dab076d1d075",
+      "python": 1,
+      "run_id": "1ae384d5e85b4749873f08d95ef506f5",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 13,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_53_36.935975_00_00-d3400d7f458bc1e1-ec4ac45364b74e2cb07b73a28ff658eb.json",
+      "id": "020088e091c78ba5",
+      "python": 2,
+      "run_id": "ec4ac45364b74e2cb07b73a28ff658eb",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_53_56.612592_00_00-d3400d7f458bc1e1-ced3fce005a64ddf9c5ab008cb942a1a.json",
+      "id": "618464e39c0fb721",
+      "python": 3,
+      "run_id": "ced3fce005a64ddf9c5ab008cb942a1a",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_54_17.288083_00_00-d3400d7f458bc1e1-ea0ad0f6772c4763ad4882853b520878.json",
+      "id": "362442f9a860e1b3",
+      "python": 4,
+      "run_id": "ea0ad0f6772c4763ad4882853b520878",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_54_42.712774_00_00-958d4a8dfa242f6c-64d6f49ecc5e4ff58b7c358e1954f5a4.json",
+      "id": "0424004ea26657de",
+      "python": 0,
+      "run_id": "64d6f49ecc5e4ff58b7c358e1954f5a4",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_55_04.138376_00_00-958d4a8dfa242f6c-28ff87b9b9cf46d1835d0f30813ae043.json",
+      "id": "8ce4b4f2f29a0fe6",
+      "python": 1,
+      "run_id": "28ff87b9b9cf46d1835d0f30813ae043",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 13,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_55_25.810134_00_00-958d4a8dfa242f6c-5d69a63d93c04085b2bd43845be78ed1.json",
+      "id": "9844d223ba106dd5",
+      "python": 2,
+      "run_id": "5d69a63d93c04085b2bd43845be78ed1",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_55_50.102099_00_00-958d4a8dfa242f6c-2d4efd9d6a7a4889803123f4d5aad666.json",
+      "id": "978c3b24b0d98997",
+      "python": 3,
+      "run_id": "2d4efd9d6a7a4889803123f4d5aad666",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_56_11.438076_00_00-958d4a8dfa242f6c-6b62381a0aa446fdae99c46825da7811.json",
+      "id": "71f4c60226b67b9c",
+      "python": 4,
+      "run_id": "6b62381a0aa446fdae99c46825da7811",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_56_35.441969_00_00-7f9e6a1e1325e445-3e4b693e2863402992ef16ef2cef2cf5.json",
+      "id": "a4bfe0ad2a3a1537",
+      "python": 0,
+      "run_id": "3e4b693e2863402992ef16ef2cef2cf5",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 20,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_56_54.276630_00_00-7f9e6a1e1325e445-7b65c4b3e18c4fa9aa0c322d6156f4db.json",
+      "id": "7bb8d6262ba2f267",
+      "python": 1,
+      "run_id": "7b65c4b3e18c4fa9aa0c322d6156f4db",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 13,
+        "skipped": 3
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_57_14.119699_00_00-7f9e6a1e1325e445-40f93284001a41ed9aa41a03f607abdd.json",
+      "id": "b4c03b30be69ffd6",
+      "python": 2,
+      "run_id": "40f93284001a41ed9aa41a03f607abdd",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_57_37.163312_00_00-7f9e6a1e1325e445-f100a97638b440c38321dcafe32502cd.json",
+      "id": "4d2f3a4a7ad1b4a2",
+      "python": 3,
+      "run_id": "f100a97638b440c38321dcafe32502cd",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 4,
+        "invalid": 0,
+        "ok": 16,
+        "skipped": 0
+      },
+      "fixture_build": "installed",
+      "history_path": "toothbrush/2026-12-07T22_58_00.975321_00_00-7f9e6a1e1325e445-667d253664914af9b71972198de5cf72.json",
+      "id": "d51aa427b4ceb29f",
+      "python": 4,
+      "run_id": "667d253664914af9b71972198de5cf72",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "config": {
+    "cases": [
+      "tight_loop",
+      "many_calls",
+      "calls_unprofiled",
+      "recursive",
+      "shallow_after_deep",
+      "generators",
+      "hot_decorated",
+      "wrap_both",
+      "async_calls",
+      "async_tasks",
+      "threads_8",
+      "threads_64",
+      "thread_churn",
+      "threads_distinct",
+      "cy_tight_loop",
+      "cy_many_calls",
+      "cy_recursive",
+      "enable_disable",
+      "import_time",
+      "first_profiler"
+    ],
+    "cython_version": "Cython==3.2.4",
+    "installer": "auto",
+    "samples": 7,
+    "scale": 1.0,
+    "setuptools_version": "setuptools==82.0.1",
+    "timeout": 180,
+    "warmups": 2,
+    "wheel_version": "wheel==0.46.3",
+    "with_cython": true
+  },
+  "created_utc": "2026-12-07T22:49:27.104038+00:00",
+  "id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+  "kind": "historical-campaign",
+  "machine": "toothbrush",
+  "pythons": [
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 19.1.6 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.10.16",
+        "python_build": [
+          "main",
+          "Feb 12 2025 14:50:02"
+        ]
+      },
+      "request": "3.10"
+    },
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 20.1.4 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.11.13",
+        "python_build": [
+          "main",
+          "Jun  4 2025 17:37:17"
+        ]
+      },
+      "request": "3.11"
+    },
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.12.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:48"
+        ]
+      },
+      "request": "3.12"
+    },
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:13"
+        ]
+      },
+      "request": "3.13"
+    },
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 21.1.4 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.14.2",
+        "python_build": [
+          "main",
+          "Jan 14 2026 19:38:07"
+        ]
+      },
+      "request": "3.14"
+    }
+  ],
+  "schema_version": 1,
+  "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+  "targets": [
+    {
+      "commit_date": "2024-04-28T16:38:10-04:00",
+      "declared_python": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12"
+      ],
+      "kind": "release",
+      "ref": "v4.1.3",
+      "revision": "c7153566214372d74b7b110edd80e1622734d5f7"
+    },
+    {
+      "commit_date": "2024-10-12T11:44:44-04:00",
+      "declared_python": [
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13"
+      ],
+      "kind": "release",
+      "ref": "v4.2.0",
+      "revision": "a646bf0f9ab3d15264a1be14d0d4ee6894966f6a"
+    },
+    {
+      "commit_date": "2026-02-18T09:33:56-05:00",
+      "declared_python": [
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14"
+      ],
+      "kind": "release",
+      "ref": "v5.0.2",
+      "revision": "8929fcd3c7cfe70d146f43c5aa5459ae57265c44"
+    },
+    {
+      "commit_date": "2026-10-18T17:38:36-04:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "release",
+      "ref": "v5.1.0",
+      "revision": "d3400d7f458bc1e1f172145e6dfa973b89034f23"
+    },
+    {
+      "commit_date": "2026-11-13T09:57:31-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "958d4a8dfa242f6c1d601bade6d493f9f466a518",
+      "revision": "958d4a8dfa242f6c1d601bade6d493f9f466a518"
+    },
+    {
+      "commit_date": "2026-12-07T15:51:05-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "HEAD",
+      "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0"
+    }
+  ]
+}

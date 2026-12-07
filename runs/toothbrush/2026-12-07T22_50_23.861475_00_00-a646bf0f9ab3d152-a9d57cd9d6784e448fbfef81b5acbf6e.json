@@ -1,0 +1,2686 @@
+{
+  "cases": [
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 56,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "tight_loop",
+      "pairs": [
+        {
+          "control_ns": 3199750,
+          "profiled_ns": 55017209
+        },
+        {
+          "control_ns": 2347071,
+          "profiled_ns": 55690028
+        },
+        {
+          "control_ns": 2863036,
+          "profiled_ns": 55731348
+        },
+        {
+          "control_ns": 2427007,
+          "profiled_ns": 55911785
+        },
+        {
+          "control_ns": 2278951,
+          "profiled_ns": 55798914
+        },
+        {
+          "control_ns": 2598849,
+          "profiled_ns": 54336187
+        },
+        {
+          "control_ns": 3648468,
+          "profiled_ns": 55823533
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 100000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 61,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "many_calls",
+      "pairs": [
+        {
+          "control_ns": 1435131,
+          "profiled_ns": 11719962
+        },
+        {
+          "control_ns": 1420977,
+          "profiled_ns": 11416650
+        },
+        {
+          "control_ns": 1073933,
+          "profiled_ns": 10476135
+        },
+        {
+          "control_ns": 1125045,
+          "profiled_ns": 10951244
+        },
+        {
+          "control_ns": 1486682,
+          "profiled_ns": 9957448
+        },
+        {
+          "control_ns": 1149560,
+          "profiled_ns": 9569861
+        },
+        {
+          "control_ns": 1118762,
+          "profiled_ns": 10294245
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 20000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 72,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "calls_unprofiled",
+      "pairs": [
+        {
+          "control_ns": 2008857,
+          "profiled_ns": 10788266
+        },
+        {
+          "control_ns": 2676078,
+          "profiled_ns": 9072059
+        },
+        {
+          "control_ns": 2624475,
+          "profiled_ns": 9051560
+        },
+        {
+          "control_ns": 2154900,
+          "profiled_ns": 10801692
+        },
+        {
+          "control_ns": 2507891,
+          "profiled_ns": 10193425
+        },
+        {
+          "control_ns": 2311329,
+          "profiled_ns": 11182673
+        },
+        {
+          "control_ns": 1975367,
+          "profiled_ns": 10498382
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 76,
+              "observed": 10250,
+              "target": "recursive"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "recursive",
+      "pairs": [
+        {
+          "control_ns": 754043,
+          "profiled_ns": 6085848
+        },
+        {
+          "control_ns": 704376,
+          "profiled_ns": 6212620
+        },
+        {
+          "control_ns": 660123,
+          "profiled_ns": 5987667
+        },
+        {
+          "control_ns": 710268,
+          "profiled_ns": 6252412
+        },
+        {
+          "control_ns": 669067,
+          "profiled_ns": 6181509
+        },
+        {
+          "control_ns": 690123,
+          "profiled_ns": 10133275
+        },
+        {
+          "control_ns": 758364,
+          "profiled_ns": 6298626
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 250,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 20201,
+              "line": 76,
+              "observed": 20201,
+              "target": "recursive"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "shallow_after_deep",
+      "pairs": [
+        {
+          "control_ns": 1406422,
+          "profiled_ns": 13657834
+        },
+        {
+          "control_ns": 1154199,
+          "profiled_ns": 14597503
+        },
+        {
+          "control_ns": 1403853,
+          "profiled_ns": 13988656
+        },
+        {
+          "control_ns": 939032,
+          "profiled_ns": 15208115
+        },
+        {
+          "control_ns": 950892,
+          "profiled_ns": 14780078
+        },
+        {
+          "control_ns": 1000698,
+          "profiled_ns": 15699328
+        },
+        {
+          "control_ns": 984558,
+          "profiled_ns": 15504040
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 10000,
+              "line": 83,
+              "observed": 10000,
+              "target": "generator"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "generators",
+      "pairs": [
+        {
+          "control_ns": 448873,
+          "profiled_ns": 6339895
+        },
+        {
+          "control_ns": 540245,
+          "profiled_ns": 6207525
+        },
+        {
+          "control_ns": 440885,
+          "profiled_ns": 6560083
+        },
+        {
+          "control_ns": 410205,
+          "profiled_ns": 6006900
+        },
+        {
+          "control_ns": 450784,
+          "profiled_ns": 6216940
+        },
+        {
+          "control_ns": 433714,
+          "profiled_ns": 6098148
+        },
+        {
+          "control_ns": 410006,
+          "profiled_ns": 6250303
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 61,
+              "observed": 5000,
+              "target": "leaf"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "hot_decorated",
+      "pairs": [
+        {
+          "control_ns": 283668,
+          "profiled_ns": 6783265
+        },
+        {
+          "control_ns": 315328,
+          "profiled_ns": 6714560
+        },
+        {
+          "control_ns": 269000,
+          "profiled_ns": 7763184
+        },
+        {
+          "control_ns": 313952,
+          "profiled_ns": 6817310
+        },
+        {
+          "control_ns": 286890,
+          "profiled_ns": 6670536
+        },
+        {
+          "control_ns": 377199,
+          "profiled_ns": 8148207
+        },
+        {
+          "control_ns": 382779,
+          "profiled_ns": 7302301
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 5000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 3000,
+              "line": 61,
+              "observed": 3000,
+              "target": "leaf"
+            },
+            {
+              "expected": 3000,
+              "line": 87,
+              "observed": 3000,
+              "target": "nested"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "wrap_both",
+      "pairs": [
+        {
+          "control_ns": 310831,
+          "profiled_ns": 7684853
+        },
+        {
+          "control_ns": 345414,
+          "profiled_ns": 10781598
+        },
+        {
+          "control_ns": 326421,
+          "profiled_ns": 10236326
+        },
+        {
+          "control_ns": 362527,
+          "profiled_ns": 7965717
+        },
+        {
+          "control_ns": 641803,
+          "profiled_ns": 10454393
+        },
+        {
+          "control_ns": 459896,
+          "profiled_ns": 8943658
+        },
+        {
+          "control_ns": 457173,
+          "profiled_ns": 8068253
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 3000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 5000,
+              "line": 91,
+              "observed": 5000,
+              "target": "async_leaf"
+            }
+          ]
+        }
+      ],
+      "family": "async",
+      "name": "async_calls",
+      "pairs": [
+        {
+          "control_ns": 602403,
+          "profiled_ns": 3911640
+        },
+        {
+          "control_ns": 708812,
+          "profiled_ns": 4214348
+        },
+        {
+          "control_ns": 658561,
+          "profiled_ns": 4082923
+        },
+        {
+          "control_ns": 605577,
+          "profiled_ns": 4052593
+        },
+        {
+          "control_ns": 606074,
+          "profiled_ns": 4240087
+        },
+        {
+          "control_ns": 655495,
+          "profiled_ns": 4532794
+        },
+        {
+          "control_ns": 612116,
+          "profiled_ns": 4389444
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 5000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 500,
+              "line": 96,
+              "observed": 500,
+              "target": "async_yield"
+            }
+          ]
+        }
+      ],
+      "family": "async",
+      "name": "async_tasks",
+      "pairs": [
+        {
+          "control_ns": 3145959,
+          "profiled_ns": 8449588
+        },
+        {
+          "control_ns": 3408091,
+          "profiled_ns": 8733629
+        },
+        {
+          "control_ns": 3810425,
+          "profiled_ns": 11892711
+        },
+        {
+          "control_ns": 3153505,
+          "profiled_ns": 11150559
+        },
+        {
+          "control_ns": 3357824,
+          "profiled_ns": 8708018
+        },
+        {
+          "control_ns": 3285835,
+          "profiled_ns": 9535561
+        },
+        {
+          "control_ns": 3973808,
+          "profiled_ns": 10250357
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 500,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        }
+      ],
+      "family": "threads",
+      "name": "threads_8",
+      "pairs": [
+        {
+          "control_ns": 2418244,
+          "profiled_ns": 8468665
+        },
+        {
+          "control_ns": 2102102,
+          "profiled_ns": 10462782
+        },
+        {
+          "control_ns": 1780084,
+          "profiled_ns": 10458906
+        },
+        {
+          "control_ns": 1929144,
+          "profiled_ns": 8650208
+        },
+        {
+          "control_ns": 2182010,
+          "profiled_ns": 9540643
+        },
+        {
+          "control_ns": 1952048,
+          "profiled_ns": 10064884
+        },
+        {
+          "control_ns": 1919413,
+          "profiled_ns": 9352201
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 2000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 16000,
+              "line": 109,
+              "observed": 16000,
+              "target": "thread_a"
+            }
+          ]
+        }
+      ],
+      "family": "threads",
+      "name": "threads_64",
+      "pairs": [
+        {
+          "control_ns": 7114052,
+          "profiled_ns": 18025358
+        },
+        {
+          "control_ns": 8452084,
+          "profiled_ns": 19032269
+        },
+        {
+          "control_ns": 7500990,
+          "profiled_ns": 19522899
+        },
+        {
+          "control_ns": 9027975,
+          "profiled_ns": 18343667
+        },
+        {
+          "control_ns": 7663082,
+          "profiled_ns": 18551891
+        },
+        {
+          "control_ns": 8536459,
+          "profiled_ns": 19567534
+        },
+        {
+          "control_ns": 6727021,
+          "profiled_ns": 19618890
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 250,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 9600,
+              "line": 109,
+              "observed": 9600,
+              "target": "thread_a"
+            }
+          ]
+        }
+      ],
+      "family": "threads",
+      "name": "thread_churn",
+      "pairs": [
+        {
+          "control_ns": 4805542,
+          "profiled_ns": 12846281
+        },
+        {
+          "control_ns": 4278906,
+          "profiled_ns": 13354311
+        },
+        {
+          "control_ns": 5280896,
+          "profiled_ns": 11195465
+        },
+        {
+          "control_ns": 4707368,
+          "profiled_ns": 12383395
+        },
+        {
+          "control_ns": 5517384,
+          "profiled_ns": 10999264
+        },
+        {
+          "control_ns": 4225350,
+          "profiled_ns": 11754711
+        },
+        {
+          "control_ns": 4162989,
+          "profiled_ns": 11043873
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 12,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 4000,
+              "line": 109,
+              "observed": 4000,
+              "target": "thread_a"
+            },
+            {
+              "expected": 4000,
+              "line": 113,
+              "observed": 4000,
+              "target": "thread_b"
+            }
+          ]
+        }
+      ],
+      "family": "threads",
+      "name": "threads_distinct",
+      "pairs": [
+        {
+          "control_ns": 1221204,
+          "profiled_ns": 5941304
+        },
+        {
+          "control_ns": 1356868,
+          "profiled_ns": 5552029
+        },
+        {
+          "control_ns": 1263364,
+          "profiled_ns": 5982645
+        },
+        {
+          "control_ns": 1449113,
+          "profiled_ns": 6492255
+        },
+        {
+          "control_ns": 1247800,
+          "profiled_ns": 6043172
+        },
+        {
+          "control_ns": 1284644,
+          "profiled_ns": 5941959
+        },
+        {
+          "control_ns": 1252083,
+          "profiled_ns": 6354526
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 5,
+              "observed": 0,
+              "target": "cy_tight"
+            }
+          ]
+        }
+      ],
+      "family": "cython",
+      "fixture_source_sha256": "c3620970f4b3f082c6da6b3628470a389d83e03eb4a816b022dac55965d7118b",
+      "fixture_version": "0.1.0",
+      "name": "cy_tight_loop",
+      "pairs": [
+        {
+          "control_ns": 14608,
+          "profiled_ns": 2266644
+        },
+        {
+          "control_ns": 17319,
+          "profiled_ns": 2330969
+        },
+        {
+          "control_ns": 15885,
+          "profiled_ns": 2206612
+        },
+        {
+          "control_ns": 15348,
+          "profiled_ns": 2073878
+        },
+        {
+          "control_ns": 15236,
+          "profiled_ns": 2208049
+        },
+        {
+          "control_ns": 16985,
+          "profiled_ns": 2283118
+        },
+        {
+          "control_ns": 15993,
+          "profiled_ns": 2259119
+        }
+      ],
+      "reason": "observed line hit counts do not match the workload oracle",
+      "status": "invalid",
+      "timer": "not implemented",
+      "units": 100000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 10,
+              "observed": 0,
+              "target": "cy_leaf"
+            }
+          ]
+        }
+      ],
+      "family": "cython",
+      "fixture_source_sha256": "c3620970f4b3f082c6da6b3628470a389d83e03eb4a816b022dac55965d7118b",
+      "fixture_version": "0.1.0",
+      "name": "cy_many_calls",
+      "pairs": [
+        {
+          "control_ns": 774043,
+          "profiled_ns": 3866727
+        },
+        {
+          "control_ns": 769967,
+          "profiled_ns": 4154034
+        },
+        {
+          "control_ns": 1028028,
+          "profiled_ns": 4202175
+        },
+        {
+          "control_ns": 781354,
+          "profiled_ns": 4150009
+        },
+        {
+          "control_ns": 880570,
+          "profiled_ns": 4464837
+        },
+        {
+          "control_ns": 825348,
+          "profiled_ns": 3969584
+        },
+        {
+          "control_ns": 840403,
+          "profiled_ns": 4619918
+        }
+      ],
+      "reason": "observed line hit counts do not match the workload oracle",
+      "status": "invalid",
+      "timer": "not implemented",
+      "units": 20000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 10250,
+              "line": 14,
+              "observed": 0,
+              "target": "cy_recursive"
+            }
+          ]
+        }
+      ],
+      "family": "cython",
+      "fixture_source_sha256": "c3620970f4b3f082c6da6b3628470a389d83e03eb4a816b022dac55965d7118b",
+      "fixture_version": "0.1.0",
+      "name": "cy_recursive",
+      "pairs": [
+        {
+          "control_ns": 147494,
+          "profiled_ns": 824923
+        },
+        {
+          "control_ns": 158907,
+          "profiled_ns": 828444
+        },
+        {
+          "control_ns": 170041,
+          "profiled_ns": 847592
+        },
+        {
+          "control_ns": 155141,
+          "profiled_ns": 933587
+        },
+        {
+          "control_ns": 154951,
+          "profiled_ns": 764051
+        },
+        {
+          "control_ns": 179967,
+          "profiled_ns": 807425
+        },
+        {
+          "control_ns": 171453,
+          "profiled_ns": 840198
+        }
+      ],
+      "reason": "observed line hit counts do not match the workload oracle",
+      "status": "invalid",
+      "timer": "not implemented",
+      "units": 250,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [],
+      "family": "lifecycle",
+      "name": "enable_disable",
+      "pairs": [
+        {
+          "control_ns": 1746248,
+          "profiled_ns": 4347219
+        },
+        {
+          "control_ns": 1152620,
+          "profiled_ns": 2935519
+        },
+        {
+          "control_ns": 1161866,
+          "profiled_ns": 3240279
+        },
+        {
+          "control_ns": 1198610,
+          "profiled_ns": 3402503
+        },
+        {
+          "control_ns": 1119093,
+          "profiled_ns": 2907758
+        },
+        {
+          "control_ns": 1278063,
+          "profiled_ns": 4679728
+        },
+        {
+          "control_ns": 1189984,
+          "profiled_ns": 3066686
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 5000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [],
+      "family": "startup",
+      "name": "import_time",
+      "pairs": [
+        {
+          "control_ns": 9299270,
+          "profiled_ns": 27331080
+        },
+        {
+          "control_ns": 10299935,
+          "profiled_ns": 26833756
+        },
+        {
+          "control_ns": 10064415,
+          "profiled_ns": 27575523
+        },
+        {
+          "control_ns": 10805035,
+          "profiled_ns": 25481495
+        },
+        {
+          "control_ns": 9684996,
+          "profiled_ns": 27745202
+        },
+        {
+          "control_ns": 9630210,
+          "profiled_ns": 25995242
+        },
+        {
+          "control_ns": 8725685,
+          "profiled_ns": 32062453
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [],
+      "family": "startup",
+      "name": "first_profiler",
+      "pairs": [
+        {
+          "control_ns": 26813734,
+          "profiled_ns": 27394758
+        },
+        {
+          "control_ns": 29071810,
+          "profiled_ns": 26499743
+        },
+        {
+          "control_ns": 25474883,
+          "profiled_ns": 27704800
+        },
+        {
+          "control_ns": 26742743,
+          "profiled_ns": 24917459
+        },
+        {
+          "control_ns": 25602255,
+          "profiled_ns": 26050459
+        },
+        {
+          "control_ns": 25203417,
+          "profiled_ns": 25766581
+        },
+        {
+          "control_ns": 26306316,
+          "profiled_ns": 28486371
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1,
+      "warnings": []
+    }
+  ],
+  "config": {
+    "backend": "legacy",
+    "samples": 7,
+    "scale": 1.0,
+    "tsc": "auto",
+    "warmups": 2,
+    "wrap": "off"
+  },
+  "environment": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "architecture": "x86_64",
+    "compiler": "Clang 19.1.6 ",
+    "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+    "cpu_governor": "powersave",
+    "free_threaded_build": false,
+    "implementation": "CPython",
+    "kernel": "6.8.0-151-generic",
+    "logical_cpu_count": 16,
+    "os": "Linux",
+    "python": "3.10.16",
+    "python_build": [
+      "main",
+      "Feb 12 2025 14:50:02"
+    ]
+  },
+  "kind": "measurement",
+  "machine": "toothbrush",
+  "run_id": "a9d57cd9d6784e448fbfef81b5acbf6e",
+  "schema_version": 1,
+  "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+  "suite_version": "0.1.0",
+  "target": {
+    "backend": "legacy",
+    "build_toolchain": {
+      "Cython": "3.2.4",
+      "setuptools": "82.0.1",
+      "wheel": "0.46.3"
+    },
+    "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+    "commit_date": "2024-10-12T11:44:44-04:00",
+    "fixture_build": "installed",
+    "provenance": "built-from-git",
+    "ref": "v4.2.0",
+    "revision": "a646bf0f9ab3d15264a1be14d0d4ee6894966f6a",
+    "version": "4.2.0",
+    "wrap_supported": false
+  },
+  "timestamp_utc": "2026-12-07T22:50:23.861475+00:00"
+}
