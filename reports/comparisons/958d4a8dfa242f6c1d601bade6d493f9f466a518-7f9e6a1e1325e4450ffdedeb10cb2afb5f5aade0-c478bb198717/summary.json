@@ -1,0 +1,2924 @@
+{
+  "baseline": "958d4a8dfa242f6c1d601bade6d493f9f466a518",
+  "candidate": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+  "cohort": [
+    "tight_loop",
+    "many_calls",
+    "calls_unprofiled"
+  ],
+  "excluded": [
+    {
+      "after_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "before_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 8.3.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:56ba32a1c5aa030914cc957f1c9fe58d9d462bdf89a1e5f2b4dbdda68085327e",
+        "docker_base_id": "sha256:6a16f0d6824577f4295aa0324e581796320c0fd4ad7f9b801698b2ac5e1baf5d",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.6.15",
+        "python_build": [
+          "default",
+          "Dec 21 2021 12:20:05"
+        ]
+      },
+      "machine": "toothbrush",
+      "reason": "incomplete or invalid cohort",
+      "requested_backend": "auto",
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "after_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "before_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 10.2.1 20210110",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:f36f6fe9ddb2622aab9803944cbe7e2bc50be75d624a081f7895e60e7c6b7f0a",
+        "docker_base_id": "sha256:db1238b04cccbbd9feb8398d29e8efcd98f02b7912b7e308dea9d1cca63392ce",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.7.17",
+        "python_build": [
+          "default",
+          "Sep 20 2023 12:06:51"
+        ]
+      },
+      "machine": "toothbrush",
+      "reason": "incomplete or invalid cohort",
+      "requested_backend": "auto",
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "after_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "before_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c",
+        "docker_base_id": "sha256:3ea6eaad4f175bd42f39dae10098b1820ee522628ff04670b3ac8b89fe00c1c8",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.8.20",
+        "python_build": [
+          "default",
+          "Sep 27 2024 06:05:08"
+        ]
+      },
+      "machine": "toothbrush",
+      "reason": "incomplete or invalid cohort",
+      "requested_backend": "auto",
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "after_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "before_status": [
+        "not-selected",
+        "not-selected",
+        "not-selected"
+      ],
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:ff12c273af1e1814efcd8dfdefe16a70a4d901afe94dce721ffed8a34176f285",
+        "docker_base_id": "sha256:894dd9cb78e93e3c9ef81902619dcda7aeb78ef721ef92abcea9297eea7b293b",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.9.25",
+        "python_build": [
+          "main",
+          "Oct 31 2025 23:17:09"
+        ]
+      },
+      "machine": "toothbrush",
+      "reason": "incomplete or invalid cohort",
+      "requested_backend": "auto",
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "groups": [
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "50bfc28b99014236ae9c593734953532"
+          ],
+          "control_speedup": 1.0867027697314762,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "GCC 12.2.0",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "docker_base": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+            "docker_base_id": "sha256:8d05063b401a70ae7ef4c5f6ce1ecdff6ae33dacb476cbca070302ce28ffcd9a",
+            "docker_cpuset": null,
+            "execution": "docker",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.11.18",
+            "python_build": [
+              "main",
+              "Dec  4 2026 22:35:41"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 2.828818522618902,
+          "profiled_speedup": 2.9382611758548856,
+          "toolchain": {
+            "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+            "recipe": {
+              "pip": "25.3",
+              "requirements": [
+                "setuptools==82.0.1",
+                "wheel==0.46.3",
+                "Cython==3.2.4"
+              ]
+            },
+            "resolved_packages": [
+              "Cython==3.2.4",
+              "packaging==26.4",
+              "pip==25.3",
+              "setuptools==82.0.1",
+              "typing_extensions==4.16.0",
+              "wheel==0.46.3"
+            ]
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 1.0867027697314762,
+        "machines": 1,
+        "max_profiled_speedup": 2.9382611758548856,
+        "min_profiled_speedup": 2.9382611758548856,
+        "normalized_speedup": 2.828818522618902,
+        "profiled_speedup": 2.9382611758548856
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 1.0867027697314762,
+          "machines": 1,
+          "max_profiled_speedup": 2.9382611758548856,
+          "min_profiled_speedup": 2.9382611758548856,
+          "normalized_speedup": 2.828818522618902,
+          "os": "Linux",
+          "profiled_speedup": 2.9382611758548856
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.11.18",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "50bfc28b99014236ae9c593734953532"
+          ],
+          "control_speedup": 0.7060041865608779,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "GCC 12.2.0",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "docker_base": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+            "docker_base_id": "sha256:6fd6ebbd05fc4cf5dc3a789c47e42f4d787cb9c90fe5d29835875a934680271d",
+            "docker_cpuset": null,
+            "execution": "docker",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.10.22",
+            "python_build": [
+              "main",
+              "Oct  6 2026 04:43:19"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 2.4379680267409336,
+          "profiled_speedup": 1.697744075726186,
+          "toolchain": {
+            "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+            "recipe": {
+              "pip": "25.3",
+              "requirements": [
+                "setuptools==82.0.1",
+                "wheel==0.46.3",
+                "Cython==3.2.4"
+              ]
+            },
+            "resolved_packages": [
+              "Cython==3.2.4",
+              "packaging==26.3",
+              "pip==25.3",
+              "setuptools==82.0.1",
+              "tomli==2.5.0",
+              "typing_extensions==4.16.0",
+              "wheel==0.46.3"
+            ]
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 0.7060041865608779,
+        "machines": 1,
+        "max_profiled_speedup": 1.697744075726186,
+        "min_profiled_speedup": 1.697744075726186,
+        "normalized_speedup": 2.4379680267409336,
+        "profiled_speedup": 1.697744075726186
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 0.7060041865608779,
+          "machines": 1,
+          "max_profiled_speedup": 1.697744075726186,
+          "min_profiled_speedup": 1.697744075726186,
+          "normalized_speedup": 2.4379680267409336,
+          "os": "Linux",
+          "profiled_speedup": 1.697744075726186
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.10.22",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "d20fa9d2fd6b4deb98549bbd4e44ba35"
+          ],
+          "control_speedup": 0.9315174670943321,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "Clang 19.1.6 ",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.10.16",
+            "python_build": [
+              "main",
+              "Feb 12 2025 14:50:02"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 2.7035567749357727,
+          "profiled_speedup": 2.5653122572729314,
+          "toolchain": {
+            "Cython": "3.2.4",
+            "setuptools": "82.0.1",
+            "wheel": "0.46.3"
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 0.9315174670943321,
+        "machines": 1,
+        "max_profiled_speedup": 2.5653122572729314,
+        "min_profiled_speedup": 2.5653122572729314,
+        "normalized_speedup": 2.7035567749357727,
+        "profiled_speedup": 2.5653122572729314
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 0.9315174670943321,
+          "machines": 1,
+          "max_profiled_speedup": 2.5653122572729314,
+          "min_profiled_speedup": 2.5653122572729314,
+          "normalized_speedup": 2.7035567749357727,
+          "os": "Linux",
+          "profiled_speedup": 2.5653122572729314
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.10.16",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "d20fa9d2fd6b4deb98549bbd4e44ba35"
+          ],
+          "control_speedup": 1.174535209069879,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "Clang 20.1.4 ",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.11.13",
+            "python_build": [
+              "main",
+              "Jun  4 2025 17:37:17"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 2.645735697967484,
+          "profiled_speedup": 3.2118939700390294,
+          "toolchain": {
+            "Cython": "3.2.4",
+            "setuptools": "82.0.1",
+            "wheel": "0.46.3"
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 1.174535209069879,
+        "machines": 1,
+        "max_profiled_speedup": 3.2118939700390294,
+        "min_profiled_speedup": 3.2118939700390294,
+        "normalized_speedup": 2.645735697967484,
+        "profiled_speedup": 3.2118939700390294
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 1.174535209069879,
+          "machines": 1,
+          "max_profiled_speedup": 3.2118939700390294,
+          "min_profiled_speedup": 3.2118939700390294,
+          "normalized_speedup": 2.645735697967484,
+          "os": "Linux",
+          "profiled_speedup": 3.2118939700390294
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.11.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "50bfc28b99014236ae9c593734953532"
+          ],
+          "control_speedup": 1.038683473005121,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "GCC 12.2.0",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+            "docker_base_id": "sha256:b6d51ad82c46b4f4e76f57068ccbda96ac35b92f9f571eaa2ffbf138eae99e36",
+            "docker_cpuset": null,
+            "execution": "docker",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.14.10",
+            "python_build": [
+              "main",
+              "Dec  4 2026 22:32:02"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.4766617339724155,
+          "profiled_speedup": 1.6013046530497292,
+          "toolchain": {
+            "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+            "recipe": {
+              "pip": "25.3",
+              "requirements": [
+                "setuptools==82.0.1",
+                "wheel==0.46.3",
+                "Cython==3.2.4"
+              ]
+            },
+            "resolved_packages": [
+              "Cython==3.2.4",
+              "packaging==26.4",
+              "pip==25.3",
+              "setuptools==82.0.1",
+              "typing_extensions==4.16.0",
+              "wheel==0.46.3"
+            ]
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 1.038683473005121,
+        "machines": 1,
+        "max_profiled_speedup": 1.6013046530497292,
+        "min_profiled_speedup": 1.6013046530497292,
+        "normalized_speedup": 1.4766617339724155,
+        "profiled_speedup": 1.6013046530497292
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 1.038683473005121,
+          "machines": 1,
+          "max_profiled_speedup": 1.6013046530497292,
+          "min_profiled_speedup": 1.6013046530497292,
+          "normalized_speedup": 1.4766617339724155,
+          "os": "Linux",
+          "profiled_speedup": 1.6013046530497292
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.14.10",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "50bfc28b99014236ae9c593734953532"
+          ],
+          "control_speedup": 1.295241350883415,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "GCC 12.2.0",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "docker_base": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+            "docker_base_id": "sha256:023749eb80f06ed92111cc4644e9414945e7f0207fc9500a4103427a74fb1d98",
+            "docker_cpuset": null,
+            "execution": "docker",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.13.18",
+            "python_build": [
+              "main",
+              "Dec  4 2026 22:32:15"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.5242075135422297,
+          "profiled_speedup": 2.1429209772984,
+          "toolchain": {
+            "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+            "recipe": {
+              "pip": "25.3",
+              "requirements": [
+                "setuptools==82.0.1",
+                "wheel==0.46.3",
+                "Cython==3.2.4"
+              ]
+            },
+            "resolved_packages": [
+              "Cython==3.2.4",
+              "packaging==26.4",
+              "pip==25.3",
+              "setuptools==82.0.1",
+              "typing_extensions==4.16.0",
+              "wheel==0.46.3"
+            ]
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 1.295241350883415,
+        "machines": 1,
+        "max_profiled_speedup": 2.1429209772984,
+        "min_profiled_speedup": 2.1429209772984,
+        "normalized_speedup": 1.5242075135422297,
+        "profiled_speedup": 2.1429209772984
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 1.295241350883415,
+          "machines": 1,
+          "max_profiled_speedup": 2.1429209772984,
+          "min_profiled_speedup": 2.1429209772984,
+          "normalized_speedup": 1.5242075135422297,
+          "os": "Linux",
+          "profiled_speedup": 2.1429209772984
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.13.18",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "50bfc28b99014236ae9c593734953532"
+          ],
+          "control_speedup": 1.337434032703546,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "GCC 12.2.0",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "docker_base": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+            "docker_base_id": "sha256:e42e087de056a377bf5a86d7232f81772108ed6a277ec716e7903617be331eb1",
+            "docker_cpuset": null,
+            "execution": "docker",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.12.16",
+            "python_build": [
+              "main",
+              "Dec  4 2026 22:32:30"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.6021646761907897,
+          "profiled_speedup": 2.1996145240630662,
+          "toolchain": {
+            "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+            "recipe": {
+              "pip": "25.3",
+              "requirements": [
+                "setuptools==82.0.1",
+                "wheel==0.46.3",
+                "Cython==3.2.4"
+              ]
+            },
+            "resolved_packages": [
+              "Cython==3.2.4",
+              "packaging==26.4",
+              "pip==25.3",
+              "setuptools==82.0.1",
+              "typing_extensions==4.16.0",
+              "wheel==0.46.3"
+            ]
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 1.337434032703546,
+        "machines": 1,
+        "max_profiled_speedup": 2.1996145240630662,
+        "min_profiled_speedup": 2.1996145240630662,
+        "normalized_speedup": 1.6021646761907897,
+        "profiled_speedup": 2.1996145240630662
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 1.337434032703546,
+          "machines": 1,
+          "max_profiled_speedup": 2.1996145240630662,
+          "min_profiled_speedup": 2.1996145240630662,
+          "normalized_speedup": 1.6021646761907897,
+          "os": "Linux",
+          "profiled_speedup": 2.1996145240630662
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.12.16",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "d20fa9d2fd6b4deb98549bbd4e44ba35"
+          ],
+          "control_speedup": 0.9332737960584468,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "Clang 22.1.3 ",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.12.13",
+            "python_build": [
+              "main",
+              "May  4 2026 21:09:48"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.6060065307973528,
+          "profiled_speedup": 1.4987426112569433,
+          "toolchain": {
+            "Cython": "3.2.4",
+            "setuptools": "82.0.1",
+            "wheel": "0.46.3"
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 0.9332737960584468,
+        "machines": 1,
+        "max_profiled_speedup": 1.4987426112569433,
+        "min_profiled_speedup": 1.4987426112569433,
+        "normalized_speedup": 1.6060065307973528,
+        "profiled_speedup": 1.4987426112569433
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 0.9332737960584468,
+          "machines": 1,
+          "max_profiled_speedup": 1.4987426112569433,
+          "min_profiled_speedup": 1.4987426112569433,
+          "normalized_speedup": 1.6060065307973528,
+          "os": "Linux",
+          "profiled_speedup": 1.4987426112569433
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.12.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 2,
+          "campaign_ids": [
+            "2d5d87ed22c145e1a781fbe6cb09f18f",
+            "d20fa9d2fd6b4deb98549bbd4e44ba35"
+          ],
+          "control_speedup": 0.9954194768554065,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "Clang 22.1.3 ",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.13.13",
+            "python_build": [
+              "main",
+              "May  4 2026 21:09:13"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.5008607099769087,
+          "profiled_speedup": 1.5158359341429626,
+          "toolchain": {
+            "Cython": "3.2.4",
+            "setuptools": "82.0.1",
+            "wheel": "0.46.3"
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 0.9954194768554065,
+        "machines": 1,
+        "max_profiled_speedup": 1.5158359341429626,
+        "min_profiled_speedup": 1.5158359341429626,
+        "normalized_speedup": 1.5008607099769087,
+        "profiled_speedup": 1.5158359341429626
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 0.9954194768554065,
+          "machines": 1,
+          "max_profiled_speedup": 1.5158359341429626,
+          "min_profiled_speedup": 1.5158359341429626,
+          "normalized_speedup": 1.5008607099769087,
+          "os": "Linux",
+          "profiled_speedup": 1.5158359341429626
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.13.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    },
+    {
+      "hosts": [
+        {
+          "campaign_count": 1,
+          "campaign_ids": [
+            "d20fa9d2fd6b4deb98549bbd4e44ba35"
+          ],
+          "control_speedup": 0.8712062764437388,
+          "environment": {
+            "affinity": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "architecture": "x86_64",
+            "compiler": "Clang 21.1.4 ",
+            "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+            "cpu_governor": "powersave",
+            "free_threaded_build": false,
+            "implementation": "CPython",
+            "kernel": "6.8.0-151-generic",
+            "logical_cpu_count": 16,
+            "os": "Linux",
+            "python": "3.14.2",
+            "python_build": [
+              "main",
+              "Jan 14 2026 19:38:07"
+            ]
+          },
+          "machine": "toothbrush",
+          "normalized_speedup": 1.6654026676929106,
+          "profiled_speedup": 1.4908987905839974,
+          "toolchain": {
+            "Cython": "3.2.4",
+            "setuptools": "82.0.1",
+            "wheel": "0.46.3"
+          }
+        }
+      ],
+      "overall": {
+        "control_speedup": 0.8712062764437388,
+        "machines": 1,
+        "max_profiled_speedup": 1.4908987905839974,
+        "min_profiled_speedup": 1.4908987905839974,
+        "normalized_speedup": 1.6654026676929106,
+        "profiled_speedup": 1.4908987905839974
+      },
+      "platforms": [
+        {
+          "architecture": "x86_64",
+          "control_speedup": 0.8712062764437388,
+          "machines": 1,
+          "max_profiled_speedup": 1.4908987905839974,
+          "min_profiled_speedup": 1.4908987905839974,
+          "normalized_speedup": 1.6654026676929106,
+          "os": "Linux",
+          "profiled_speedup": 1.4908987905839974
+        }
+      ],
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.14.2",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      }
+    }
+  ],
+  "kind": "cross-machine-comparison",
+  "pairs": [
+    {
+      "baseline_path": "toothbrush/2026-12-08T01_10_49.364472_00_00-958d4a8dfa242f6c-e4530d2e9d7f42bf847a3ea44ed53b24.json",
+      "baseline_run": "e4530d2e9d7f42bf847a3ea44ed53b24",
+      "campaign_id": "2d5d87ed22c145e1a781fbe6cb09f18f",
+      "candidate_path": "toothbrush/2026-12-08T01_11_02.925490_00_00-7f9e6a1e1325e445-ac226c6936664da28732bb5b78c94643.json",
+      "candidate_run": "ac226c6936664da28732bb5b78c94643",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 73.95728,
+          "after_profiled_mad_relative": 0.0040850717347742,
+          "after_ratio_mad_relative": 0.017532794470525494,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 185.65461,
+          "before_profiled_mad_relative": 0.05114538957999907,
+          "before_ratio_mad_relative": 0.05405673247441343,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 1.075840879159184,
+          "normalized_speedup": 1.9845525190205615,
+          "profiled_speedup": 2.199464279486675
+        },
+        {
+          "after_added_ns_per_unit": 101.81965,
+          "after_profiled_mad_relative": 0.06224345551166992,
+          "after_ratio_mad_relative": 0.05233788148593275,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 186.4912,
+          "before_profiled_mad_relative": 0.009541014426493931,
+          "before_ratio_mad_relative": 0.031519124047993986,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.0491156210318129,
+          "normalized_speedup": 1.606789653358488,
+          "profiled_speedup": 1.6187788473258973
+        },
+        {
+          "after_added_ns_per_unit": 146.105,
+          "after_profiled_mad_relative": 0.024121532119127067,
+          "after_ratio_mad_relative": 0.030476339511609867,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 216.809,
+          "before_profiled_mad_relative": 0.012720528441490011,
+          "before_ratio_mad_relative": 0.025370217808154186,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.0037149368387248,
+          "normalized_speedup": 1.046295977298756,
+          "profiled_speedup": 1.0756144696010428
+        }
+      ],
+      "control_speedup": 1.0424628675037722,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:13"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "629a4234ef0d73c7f3c3097339751cb9d0ed4bc34a5a0d3595de8799735ffb18",
+      "normalized_speedup": 1.4942573229580913,
+      "profiled_speedup": 1.5645412689059317,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.13.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-08T00_43_31.439758_00_00-958d4a8dfa242f6c-83a7f7007fd3434e807cbff525b1b9b4.json",
+      "baseline_run": "83a7f7007fd3434e807cbff525b1b9b4",
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "candidate_path": "toothbrush/2026-12-08T00_45_19.521114_00_00-7f9e6a1e1325e445-2d9146a649d246bea01c6fe861e58882.json",
+      "candidate_run": "2d9146a649d246bea01c6fe861e58882",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 108.50567,
+          "after_profiled_mad_relative": 0.03821107937051493,
+          "after_ratio_mad_relative": 0.1365028126048072,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 217.33387,
+          "before_profiled_mad_relative": 0.029955036869405687,
+          "before_ratio_mad_relative": 0.030215376209843124,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.8132554494836122,
+          "normalized_speedup": 2.066618040044273,
+          "profiled_speedup": 1.7150013441957404
+        },
+        {
+          "after_added_ns_per_unit": 169.27515,
+          "after_profiled_mad_relative": 0.050527789726835734,
+          "after_ratio_mad_relative": 0.18851290230800705,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 307.0429,
+          "before_profiled_mad_relative": 0.1073838426429055,
+          "before_ratio_mad_relative": 0.11662092924470087,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 0.7950195999214198,
+          "normalized_speedup": 1.9480394330237856,
+          "profiled_speedup": 1.4293973038621637
+        },
+        {
+          "after_added_ns_per_unit": 291.653,
+          "after_profiled_mad_relative": 0.22270758064653529,
+          "after_ratio_mad_relative": 0.035018328645883806,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 6282.376,
+          "before_profiled_mad_relative": 0.01578618818482011,
+          "before_ratio_mad_relative": 0.0026825599894472097,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 0.5442732768125309,
+          "normalized_speedup": 3.5993663905621895,
+          "profiled_speedup": 1.9961779207245103
+        }
+      ],
+      "control_speedup": 0.7060041865608779,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+        "docker_base_id": "sha256:6fd6ebbd05fc4cf5dc3a789c47e42f4d787cb9c90fe5d29835875a934680271d",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.10.22",
+        "python_build": [
+          "main",
+          "Oct  6 2026 04:43:19"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "56d7056e321fceb4028b0518664f7dd42d7f160e801555c25d08bf13059fe3cd",
+      "normalized_speedup": 2.4379680267409336,
+      "profiled_speedup": 1.697744075726186,
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.10.22",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "recipe": {
+          "pip": "25.3",
+          "requirements": [
+            "setuptools==82.0.1",
+            "wheel==0.46.3",
+            "Cython==3.2.4"
+          ]
+        },
+        "resolved_packages": [
+          "Cython==3.2.4",
+          "packaging==26.3",
+          "pip==25.3",
+          "setuptools==82.0.1",
+          "tomli==2.5.0",
+          "typing_extensions==4.16.0",
+          "wheel==0.46.3"
+        ]
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-08T00_43_50.399534_00_00-958d4a8dfa242f6c-e3c51615214f45ed9b179f6dfc7efbac.json",
+      "baseline_run": "e3c51615214f45ed9b179f6dfc7efbac",
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "candidate_path": "toothbrush/2026-12-08T00_45_39.732111_00_00-7f9e6a1e1325e445-26dfab303b014903a3fc39088bc9824e.json",
+      "candidate_run": "26dfab303b014903a3fc39088bc9824e",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 88.31287,
+          "after_profiled_mad_relative": 0.03932999045797344,
+          "after_ratio_mad_relative": 0.058819748280084905,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 239.40953,
+          "before_profiled_mad_relative": 0.039056480940946325,
+          "before_ratio_mad_relative": 0.0936163002442642,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.9895621224105144,
+          "normalized_speedup": 2.317398786054048,
+          "profiled_speedup": 2.379830742276146
+        },
+        {
+          "after_added_ns_per_unit": 191.54395,
+          "after_profiled_mad_relative": 0.16420951374604967,
+          "after_ratio_mad_relative": 0.13856570714938893,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 422.1424,
+          "before_profiled_mad_relative": 0.1169871128077904,
+          "before_ratio_mad_relative": 0.11412179161794579,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.1334234818585254,
+          "normalized_speedup": 2.091718504107875,
+          "profiled_speedup": 1.9959000714319235
+        },
+        {
+          "after_added_ns_per_unit": 296.294,
+          "after_profiled_mad_relative": 0.1128734132277582,
+          "after_ratio_mad_relative": 0.12644725749904676,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 8693.523,
+          "before_profiled_mad_relative": 0.0501166916174018,
+          "before_ratio_mad_relative": 0.12378227684370477,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.1441871144892801,
+          "normalized_speedup": 4.669939428759403,
+          "profiled_speedup": 5.340554187988739
+        }
+      ],
+      "control_speedup": 1.0867027697314762,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+        "docker_base_id": "sha256:8d05063b401a70ae7ef4c5f6ce1ecdff6ae33dacb476cbca070302ce28ffcd9a",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.11.18",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:35:41"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "56d7056e321fceb4028b0518664f7dd42d7f160e801555c25d08bf13059fe3cd",
+      "normalized_speedup": 2.828818522618902,
+      "profiled_speedup": 2.9382611758548856,
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.11.18",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "recipe": {
+          "pip": "25.3",
+          "requirements": [
+            "setuptools==82.0.1",
+            "wheel==0.46.3",
+            "Cython==3.2.4"
+          ]
+        },
+        "resolved_packages": [
+          "Cython==3.2.4",
+          "packaging==26.4",
+          "pip==25.3",
+          "setuptools==82.0.1",
+          "typing_extensions==4.16.0",
+          "wheel==0.46.3"
+        ]
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-08T00_44_12.238808_00_00-958d4a8dfa242f6c-f5d7db56e4dc40c9939e65445a94eef7.json",
+      "baseline_run": "f5d7db56e4dc40c9939e65445a94eef7",
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "candidate_path": "toothbrush/2026-12-08T00_45_57.593954_00_00-7f9e6a1e1325e445-2bc9ba21538942c8bf56dc9868897e16.json",
+      "candidate_run": "2bc9ba21538942c8bf56dc9868897e16",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 84.45877,
+          "after_profiled_mad_relative": 0.03388941292773923,
+          "after_ratio_mad_relative": 0.0528398563198984,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 276.63435,
+          "before_profiled_mad_relative": 0.06167191822881601,
+          "before_ratio_mad_relative": 0.07340560588473881,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 1.4112031186269285,
+          "normalized_speedup": 1.9753444116349108,
+          "profiled_speedup": 2.894128166053806
+        },
+        {
+          "after_added_ns_per_unit": 99.30115,
+          "after_profiled_mad_relative": 0.010555586021376498,
+          "after_ratio_mad_relative": 0.007831031830779269,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 306.9528,
+          "before_profiled_mad_relative": 0.027263462921969763,
+          "before_ratio_mad_relative": 0.05028666190325555,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.2451928191304846,
+          "normalized_speedup": 2.0203489831524863,
+          "profiled_speedup": 2.5861898324208363
+        },
+        {
+          "after_added_ns_per_unit": 263.303,
+          "after_profiled_mad_relative": 0.03263523718181918,
+          "after_ratio_mad_relative": 0.037731414938414046,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 472.188,
+          "before_profiled_mad_relative": 0.2238025736598187,
+          "before_ratio_mad_relative": 0.04049591370369912,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.3614163923705496,
+          "normalized_speedup": 1.0305100596926102,
+          "profiled_speedup": 1.4218755167510004
+        }
+      ],
+      "control_speedup": 1.337434032703546,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+        "docker_base_id": "sha256:e42e087de056a377bf5a86d7232f81772108ed6a277ec716e7903617be331eb1",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.12.16",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:30"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "56d7056e321fceb4028b0518664f7dd42d7f160e801555c25d08bf13059fe3cd",
+      "normalized_speedup": 1.6021646761907897,
+      "profiled_speedup": 2.1996145240630662,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.12.16",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "recipe": {
+          "pip": "25.3",
+          "requirements": [
+            "setuptools==82.0.1",
+            "wheel==0.46.3",
+            "Cython==3.2.4"
+          ]
+        },
+        "resolved_packages": [
+          "Cython==3.2.4",
+          "packaging==26.4",
+          "pip==25.3",
+          "setuptools==82.0.1",
+          "typing_extensions==4.16.0",
+          "wheel==0.46.3"
+        ]
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-08T00_44_36.355821_00_00-958d4a8dfa242f6c-7717494e64d44b849dd64fbf20683f95.json",
+      "baseline_run": "7717494e64d44b849dd64fbf20683f95",
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "candidate_path": "toothbrush/2026-12-08T00_46_13.814580_00_00-7f9e6a1e1325e445-9379e41b885d4dea80626dc8bf379ab1.json",
+      "candidate_run": "9379e41b885d4dea80626dc8bf379ab1",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 95.48338,
+          "after_profiled_mad_relative": 0.025262761105896637,
+          "after_ratio_mad_relative": 0.017480496050649736,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 274.93082,
+          "before_profiled_mad_relative": 0.05466728998899363,
+          "before_ratio_mad_relative": 0.16064108111831096,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 1.1027382890407358,
+          "normalized_speedup": 1.972207217158166,
+          "profiled_speedup": 2.4059747325481733
+        },
+        {
+          "after_added_ns_per_unit": 101.32185,
+          "after_profiled_mad_relative": 0.014447386976801478,
+          "after_ratio_mad_relative": 0.035185904472989776,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 288.3946,
+          "before_profiled_mad_relative": 0.11009717273368587,
+          "before_ratio_mad_relative": 0.11693993659665997,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.054955524281491,
+          "normalized_speedup": 1.8370692382420517,
+          "profiled_speedup": 2.3424980926608607
+        },
+        {
+          "after_added_ns_per_unit": 348.665,
+          "after_profiled_mad_relative": 0.13549706677208004,
+          "after_ratio_mad_relative": 0.07242995381988629,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 562.789,
+          "before_profiled_mad_relative": 0.004709456506256274,
+          "before_ratio_mad_relative": 0.015548596430832222,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.8678650576382294,
+          "normalized_speedup": 0.9773592457586584,
+          "profiled_speedup": 1.7460157648188253
+        }
+      ],
+      "control_speedup": 1.295241350883415,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+        "docker_base_id": "sha256:023749eb80f06ed92111cc4644e9414945e7f0207fc9500a4103427a74fb1d98",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.18",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:15"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "56d7056e321fceb4028b0518664f7dd42d7f160e801555c25d08bf13059fe3cd",
+      "normalized_speedup": 1.5242075135422297,
+      "profiled_speedup": 2.1429209772984,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.13.18",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "recipe": {
+          "pip": "25.3",
+          "requirements": [
+            "setuptools==82.0.1",
+            "wheel==0.46.3",
+            "Cython==3.2.4"
+          ]
+        },
+        "resolved_packages": [
+          "Cython==3.2.4",
+          "packaging==26.4",
+          "pip==25.3",
+          "setuptools==82.0.1",
+          "typing_extensions==4.16.0",
+          "wheel==0.46.3"
+        ]
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-08T00_44_59.515277_00_00-958d4a8dfa242f6c-e13a796c7a0f49d6af2bf4e51fa6739b.json",
+      "baseline_run": "e13a796c7a0f49d6af2bf4e51fa6739b",
+      "campaign_id": "50bfc28b99014236ae9c593734953532",
+      "candidate_path": "toothbrush/2026-12-08T00_46_30.311404_00_00-7f9e6a1e1325e445-0a992fac2e33405fa39f31f285673456.json",
+      "candidate_run": "0a992fac2e33405fa39f31f285673456",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 100.38477,
+          "after_profiled_mad_relative": 0.13434342313424916,
+          "after_ratio_mad_relative": 0.07224403361646095,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 226.77227,
+          "before_profiled_mad_relative": 0.013954335894135183,
+          "before_ratio_mad_relative": 0.12657426956920498,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 1.044033534629544,
+          "normalized_speedup": 1.8870192822701384,
+          "profiled_speedup": 1.8167335150944743
+        },
+        {
+          "after_added_ns_per_unit": 98.33715,
+          "after_profiled_mad_relative": 0.006051335978203719,
+          "after_ratio_mad_relative": 0.01750711063156262,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 193.08285,
+          "before_profiled_mad_relative": 0.04041258157761421,
+          "before_ratio_mad_relative": 0.03854422492614423,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.017006640579662,
+          "normalized_speedup": 1.5874855170845157,
+          "profiled_speedup": 1.6498146086980272
+        },
+        {
+          "after_added_ns_per_unit": 207.355,
+          "after_profiled_mad_relative": 0.01911102120010675,
+          "after_ratio_mad_relative": 0.03698875477834923,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 470.024,
+          "before_profiled_mad_relative": 0.10629000462903802,
+          "before_ratio_mad_relative": 0.07118561629035214,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.0553862385557184,
+          "normalized_speedup": 1.074872501634469,
+          "profiled_speedup": 1.369921002196037
+        }
+      ],
+      "control_speedup": 1.038683473005121,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+        "docker_base_id": "sha256:b6d51ad82c46b4f4e76f57068ccbda96ac35b92f9f571eaa2ffbf138eae99e36",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.14.10",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:02"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "56d7056e321fceb4028b0518664f7dd42d7f160e801555c25d08bf13059fe3cd",
+      "normalized_speedup": 1.4766617339724155,
+      "profiled_speedup": 1.6013046530497292,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.14.10",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+        "recipe": {
+          "pip": "25.3",
+          "requirements": [
+            "setuptools==82.0.1",
+            "wheel==0.46.3",
+            "Cython==3.2.4"
+          ]
+        },
+        "resolved_packages": [
+          "Cython==3.2.4",
+          "packaging==26.4",
+          "pip==25.3",
+          "setuptools==82.0.1",
+          "typing_extensions==4.16.0",
+          "wheel==0.46.3"
+        ]
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-07T22_54_42.712774_00_00-958d4a8dfa242f6c-64d6f49ecc5e4ff58b7c358e1954f5a4.json",
+      "baseline_run": "64d6f49ecc5e4ff58b7c358e1954f5a4",
+      "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+      "candidate_path": "toothbrush/2026-12-07T22_56_35.441969_00_00-7f9e6a1e1325e445-3e4b693e2863402992ef16ef2cef2cf5.json",
+      "candidate_run": "3e4b693e2863402992ef16ef2cef2cf5",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 96.3654,
+          "after_profiled_mad_relative": 0.01957159681256595,
+          "after_ratio_mad_relative": 0.058556574442312354,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 213.53378,
+          "before_profiled_mad_relative": 0.020122135547006054,
+          "before_ratio_mad_relative": 0.13384441154699922,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.9410377367391898,
+          "normalized_speedup": 1.9349983551560515,
+          "profiled_speedup": 1.966112874932368
+        },
+        {
+          "after_added_ns_per_unit": 108.92225,
+          "after_profiled_mad_relative": 0.018223428380237182,
+          "after_ratio_mad_relative": 0.042313471717340415,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 296.64845,
+          "before_profiled_mad_relative": 0.03525143237678835,
+          "before_ratio_mad_relative": 0.0443473495303733,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 0.9397903592273191,
+          "normalized_speedup": 2.2251185692257383,
+          "profiled_speedup": 2.095900368043422
+        },
+        {
+          "after_added_ns_per_unit": 34.721,
+          "after_profiled_mad_relative": 0.015741943162902575,
+          "after_ratio_mad_relative": 0.053211485337610206,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 7207.638,
+          "before_profiled_mad_relative": 0.02682721038965882,
+          "before_ratio_mad_relative": 0.04230086960372031,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 0.9139764035640613,
+          "normalized_speedup": 4.589577676125615,
+          "profiled_speedup": 4.0967704256653406
+        }
+      ],
+      "control_speedup": 0.9315174670943321,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 19.1.6 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.10.16",
+        "python_build": [
+          "main",
+          "Feb 12 2025 14:50:02"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "2983c56be57073e243dceb347fb966d01d5047186919b8ac2e01b1a19ed3ce64",
+      "normalized_speedup": 2.7035567749357727,
+      "profiled_speedup": 2.5653122572729314,
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.10.16",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-07T22_55_04.138376_00_00-958d4a8dfa242f6c-28ff87b9b9cf46d1835d0f30813ae043.json",
+      "baseline_run": "28ff87b9b9cf46d1835d0f30813ae043",
+      "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+      "candidate_path": "toothbrush/2026-12-07T22_56_54.276630_00_00-7f9e6a1e1325e445-7b65c4b3e18c4fa9aa0c322d6156f4db.json",
+      "candidate_run": "7b65c4b3e18c4fa9aa0c322d6156f4db",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 100.00794,
+          "after_profiled_mad_relative": 0.042084373966336644,
+          "after_ratio_mad_relative": 0.030047597713017092,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 233.29122,
+          "before_profiled_mad_relative": 0.005215618348934435,
+          "before_ratio_mad_relative": 0.013171533738446414,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 1.2269258606811235,
+          "normalized_speedup": 1.9350787828637395,
+          "profiled_speedup": 2.085431747672179
+        },
+        {
+          "after_added_ns_per_unit": 126.59835,
+          "after_profiled_mad_relative": 0.029578933246671237,
+          "after_ratio_mad_relative": 0.09086039040871974,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 369.3684,
+          "before_profiled_mad_relative": 0.03772136054621474,
+          "before_ratio_mad_relative": 0.0322469310859461,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.3049221318283954,
+          "normalized_speedup": 1.9566554231615605,
+          "profiled_speedup": 2.4425216934729335
+        },
+        {
+          "after_added_ns_per_unit": 181.401,
+          "after_profiled_mad_relative": 0.03207543888128754,
+          "after_ratio_mad_relative": 0.06099075620584495,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 9090.563,
+          "before_profiled_mad_relative": 0.02944965090877265,
+          "before_ratio_mad_relative": 0.0827520679524833,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 1.0120342328418062,
+          "normalized_speedup": 4.8913233017430375,
+          "profiled_speedup": 6.505028292479302
+        }
+      ],
+      "control_speedup": 1.174535209069879,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 20.1.4 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.11.13",
+        "python_build": [
+          "main",
+          "Jun  4 2025 17:37:17"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "2983c56be57073e243dceb347fb966d01d5047186919b8ac2e01b1a19ed3ce64",
+      "normalized_speedup": 2.645735697967484,
+      "profiled_speedup": 3.2118939700390294,
+      "protocol": {
+        "actual_backend_after": "legacy",
+        "actual_backend_before": "legacy",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.11.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-07T22_55_25.810134_00_00-958d4a8dfa242f6c-5d69a63d93c04085b2bd43845be78ed1.json",
+      "baseline_run": "5d69a63d93c04085b2bd43845be78ed1",
+      "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+      "candidate_path": "toothbrush/2026-12-07T22_57_14.119699_00_00-7f9e6a1e1325e445-40f93284001a41ed9aa41a03f607abdd.json",
+      "candidate_run": "40f93284001a41ed9aa41a03f607abdd",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 73.30619,
+          "after_profiled_mad_relative": 0.026465132913739208,
+          "after_ratio_mad_relative": 0.0497502390237227,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 179.88754,
+          "before_profiled_mad_relative": 0.018997538669840507,
+          "before_ratio_mad_relative": 0.02535006418855298,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.978346526537163,
+          "normalized_speedup": 2.179249979536611,
+          "profiled_speedup": 2.1168760515030236
+        },
+        {
+          "after_added_ns_per_unit": 87.73805,
+          "after_profiled_mad_relative": 0.03591377435136683,
+          "after_ratio_mad_relative": 0.03938304614753054,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 200.07325,
+          "before_profiled_mad_relative": 0.014579569177037833,
+          "before_ratio_mad_relative": 0.006518771428964263,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 1.017549040396616,
+          "normalized_speedup": 1.811109706801109,
+          "profiled_speedup": 1.8477872875200325
+        },
+        {
+          "after_added_ns_per_unit": 263.106,
+          "after_profiled_mad_relative": 0.00998476614496247,
+          "after_ratio_mad_relative": 0.07537475065791395,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 296.714,
+          "before_profiled_mad_relative": 0.03479851581609386,
+          "before_ratio_mad_relative": 0.02674254992251705,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 0.8165431875934039,
+          "normalized_speedup": 1.0495185334494694,
+          "profiled_speedup": 0.86066424365446
+        }
+      ],
+      "control_speedup": 0.9332737960584468,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.12.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:48"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "2983c56be57073e243dceb347fb966d01d5047186919b8ac2e01b1a19ed3ce64",
+      "normalized_speedup": 1.6060065307973528,
+      "profiled_speedup": 1.4987426112569433,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.12.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-07T22_55_50.102099_00_00-958d4a8dfa242f6c-2d4efd9d6a7a4889803123f4d5aad666.json",
+      "baseline_run": "2d4efd9d6a7a4889803123f4d5aad666",
+      "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+      "candidate_path": "toothbrush/2026-12-07T22_57_37.163312_00_00-7f9e6a1e1325e445-f100a97638b440c38321dcafe32502cd.json",
+      "candidate_run": "f100a97638b440c38321dcafe32502cd",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 86.98972,
+          "after_profiled_mad_relative": 0.02889460033522136,
+          "after_ratio_mad_relative": 0.049595078786649455,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 186.21357,
+          "before_profiled_mad_relative": 0.013477942003062486,
+          "before_ratio_mad_relative": 0.031618441757830164,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.9293556839806569,
+          "normalized_speedup": 2.0287671291519396,
+          "profiled_speedup": 1.8830041324702347
+        },
+        {
+          "after_added_ns_per_unit": 94.4237,
+          "after_profiled_mad_relative": 0.016661901718744744,
+          "after_ratio_mad_relative": 0.02709373974389872,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 187.6631,
+          "before_profiled_mad_relative": 0.02128206797100232,
+          "before_ratio_mad_relative": 0.029002141440096097,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 0.9611036515832279,
+          "normalized_speedup": 1.7407381036048777,
+          "profiled_speedup": 1.6971178690133653
+        },
+        {
+          "after_added_ns_per_unit": 256.088,
+          "after_profiled_mad_relative": 0.016452124398426863,
+          "after_ratio_mad_relative": 0.06307689832943432,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 220.541,
+          "before_profiled_mad_relative": 0.021657076566996825,
+          "before_ratio_mad_relative": 0.0243065241723722,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 0.9549697099606469,
+          "normalized_speedup": 0.9700079569005837,
+          "profiled_speedup": 0.9881958961560567
+        }
+      ],
+      "control_speedup": 0.948376086207041,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:13"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "2983c56be57073e243dceb347fb966d01d5047186919b8ac2e01b1a19ed3ce64",
+      "normalized_speedup": 1.5074640969957263,
+      "profiled_speedup": 1.4671305993799935,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.13.13",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "baseline_path": "toothbrush/2026-12-07T22_56_11.438076_00_00-958d4a8dfa242f6c-6b62381a0aa446fdae99c46825da7811.json",
+      "baseline_run": "6b62381a0aa446fdae99c46825da7811",
+      "campaign_id": "d20fa9d2fd6b4deb98549bbd4e44ba35",
+      "candidate_path": "toothbrush/2026-12-07T22_58_00.975321_00_00-7f9e6a1e1325e445-667d253664914af9b71972198de5cf72.json",
+      "candidate_run": "667d253664914af9b71972198de5cf72",
+      "cases": [
+        {
+          "after_added_ns_per_unit": 89.37626,
+          "after_profiled_mad_relative": 0.11819824515632275,
+          "after_ratio_mad_relative": 0.04545825646809714,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 168.1823,
+          "before_profiled_mad_relative": 0.010066120451647743,
+          "before_ratio_mad_relative": 0.01330505603695649,
+          "before_timer": "not implemented",
+          "case": "tight_loop",
+          "control_speedup": 0.9005417777198743,
+          "normalized_speedup": 2.0398524971873835,
+          "profiled_speedup": 1.712345839543652
+        },
+        {
+          "after_added_ns_per_unit": 79.9973,
+          "after_profiled_mad_relative": 0.04544007032872399,
+          "after_ratio_mad_relative": 0.2104471284228232,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 175.3966,
+          "before_profiled_mad_relative": 0.016873484194203425,
+          "before_ratio_mad_relative": 0.018498775103164302,
+          "before_timer": "not implemented",
+          "case": "many_calls",
+          "control_speedup": 0.7906263205276599,
+          "normalized_speedup": 2.0524798103606625,
+          "profiled_speedup": 1.8410449736043022
+        },
+        {
+          "after_added_ns_per_unit": 117.896,
+          "after_profiled_mad_relative": 0.023909684958090118,
+          "after_ratio_mad_relative": 0.07733204627544146,
+          "after_timer": "used",
+          "before_added_ns_per_unit": 228.229,
+          "before_profiled_mad_relative": 0.014121048226411281,
+          "before_ratio_mad_relative": 0.03207450287602691,
+          "before_timer": "not implemented",
+          "case": "calls_unprofiled",
+          "control_speedup": 0.9287265328675409,
+          "normalized_speedup": 1.1032656829842573,
+          "profiled_speedup": 1.0512078774718132
+        }
+      ],
+      "control_speedup": 0.8712062764437388,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 21.1.4 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.14.2",
+        "python_build": [
+          "main",
+          "Jan 14 2026 19:38:07"
+        ]
+      },
+      "machine": "toothbrush",
+      "manifest_sha256": "2983c56be57073e243dceb347fb966d01d5047186919b8ac2e01b1a19ed3ce64",
+      "normalized_speedup": 1.6654026676929106,
+      "profiled_speedup": 1.4908987905839974,
+      "protocol": {
+        "actual_backend_after": "monitoring",
+        "actual_backend_before": "monitoring",
+        "case_signatures": {
+          "calls_unprofiled": [
+            1000,
+            null,
+            null
+          ],
+          "many_calls": [
+            20000,
+            null,
+            null
+          ],
+          "tight_loop": [
+            100000,
+            null,
+            null
+          ]
+        },
+        "execution": "native",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "python": "3.14.2",
+        "requested_backend": "auto",
+        "samples": 7,
+        "scale": 1.0,
+        "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+        "tsc": "auto",
+        "warmups": 2,
+        "wrap": "off"
+      },
+      "requested_backend": "auto",
+      "toolchain": {
+        "Cython": "3.2.4",
+        "setuptools": "82.0.1",
+        "wheel": "0.46.3"
+      },
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,133 @@
+{
+  "cells": [
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T01_10_49.364472_00_00-958d4a8dfa242f6c-e4530d2e9d7f42bf847a3ea44ed53b24.json",
+      "id": "0424004ea26657de",
+      "python": 0,
+      "run_id": "e4530d2e9d7f42bf847a3ea44ed53b24",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T01_11_02.925490_00_00-7f9e6a1e1325e445-ac226c6936664da28732bb5b78c94643.json",
+      "id": "a4bfe0ad2a3a1537",
+      "python": 0,
+      "run_id": "ac226c6936664da28732bb5b78c94643",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "config": {
+    "cases": [
+      "tight_loop",
+      "many_calls",
+      "calls_unprofiled"
+    ],
+    "cython_version": "Cython==3.2.4",
+    "installer": "auto",
+    "samples": 7,
+    "scale": 1.0,
+    "setuptools_version": "setuptools==82.0.1",
+    "timeout": 180,
+    "warmups": 2,
+    "wheel_version": "wheel==0.46.3",
+    "with_cython": false
+  },
+  "created_utc": "2026-12-08T01:10:35.395390+00:00",
+  "id": "2d5d87ed22c145e1a781fbe6cb09f18f",
+  "kind": "historical-campaign",
+  "machine": "toothbrush",
+  "pythons": [
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:13"
+        ]
+      },
+      "request": "3.13.13"
+    }
+  ],
+  "schema_version": 1,
+  "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+  "targets": [
+    {
+      "commit_date": "2026-11-13T09:57:31-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "958d4a8dfa242f6c1d601bade6d493f9f466a518",
+      "revision": "958d4a8dfa242f6c1d601bade6d493f9f466a518"
+    },
+    {
+      "commit_date": "2026-12-07T15:51:05-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+      "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0"
+    }
+  ]
+}
