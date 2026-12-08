@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="520" viewBox="0 0 1020 520" role="img" aria-labelledby="title desc">
+<title id="title">wrap_both: Additional profiling time per workload unit</title><desc id="desc">Median paired (profiled − control) / workload units; missing values omitted. Open circles legacy, filled circles monitoring.</desc>
+<rect width="1020" height="520" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#1d2939">
+<text x="104" y="30" font-size="23" font-weight="600">wrap_both: Additional profiling time per workload unit</text>
+<text x="104" y="53" font-size="13">toothbrush | one workload | auto / off / auto | lower is better</text>
+<text x="104" y="71" font-size="12" fill="#536273">Median paired (profiled − control) / workload units · linear scale</text>
+<path d="M104 373.79H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="377.79" font-size="12" text-anchor="end">0 ns</text>
+<path d="M104 305.40H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="309.40" font-size="12" text-anchor="end">10000 ns</text>
+<path d="M104 237.00H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="241.00" font-size="12" text-anchor="end">20000 ns</text>
+<path d="M104 168.60H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="172.60" font-size="12" text-anchor="end">30000 ns</text>
+<path d="M104 100.21H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="104.21" font-size="12" text-anchor="end">40000 ns</text>
+<text x="104.00" y="405" text-anchor="middle" font-size="12">v4.1.3</text>
+<text x="104.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-04-28</text>
+<text x="272.80" y="405" text-anchor="middle" font-size="12">v4.2.0</text>
+<text x="272.80" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-10-12</text>
+<text x="441.60" y="405" text-anchor="middle" font-size="12">v5.0.2</text>
+<text x="441.60" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-02-18</text>
+<text x="610.40" y="405" text-anchor="middle" font-size="12">v5.1.0</text>
+<text x="610.40" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-10-18</text>
+<text x="779.20" y="405" text-anchor="middle" font-size="12">958d4a8dfa24</text>
+<text x="779.20" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-11-13</text>
+<text x="948.00" y="405" text-anchor="middle" font-size="12">HEAD</text>
+<text x="948.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-12-07</text>
+<circle cx="104.00" cy="356.33" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.10.16 · legacy · 2553.012 ns</title></circle>
+<path d="M104.00 356.33L272.80 354.45" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="354.45" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.10.16 · legacy · 2827.921 ns</title></circle>
+<path d="M272.80 354.45L441.60 354.41" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="354.41" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.10.16 · legacy · 2833.912 ns</title></circle>
+<path d="M441.60 354.41L610.40 351.00" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="351.00" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.10.16 · legacy · 3332.854 ns</title></circle>
+<path d="M610.40 351.00L779.20 356.18" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="356.18" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.10.16 · legacy · 2574.673 ns</title></circle>
+<path d="M779.20 356.18L948.00 357.17" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="357.17" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.10.16 · legacy · 2429.993 ns</title></circle>
+<path d="M104 450h24" stroke="#1463a3" stroke-width="3"/><text x="134" y="454" font-size="12">Python 3.10.16</text>
+<circle cx="104.00" cy="354.35" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.11.13 · legacy · 2843.057 ns</title></circle>
+<path d="M104.00 354.35L272.80 356.51" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="356.51" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.11.13 · legacy · 2527.146 ns</title></circle>
+<path d="M272.80 356.51L441.60 357.24" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="357.24" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.11.13 · legacy · 2419.614 ns</title></circle>
+<path d="M441.60 357.24L610.40 356.38" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="356.38" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.11.13 · legacy · 2545.676 ns</title></circle>
+<path d="M610.40 356.38L779.20 358.09" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="358.09" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.11.13 · legacy · 2296.127 ns</title></circle>
+<path d="M779.20 358.09L948.00 361.63" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="361.63" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.11.13 · legacy · 1778.005 ns</title></circle>
+<path d="M274 450h24" stroke="#c14819" stroke-width="3"/><text x="304" y="454" font-size="12">Python 3.11.13</text>
+<circle cx="104.00" cy="246.19" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.12.13 · legacy · 18656.621 ns</title></circle>
+<path d="M104.00 246.19L272.80 247.28" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="247.28" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.12.13 · legacy · 18497.398 ns</title></circle>
+<path d="M272.80 247.28L441.60 237.62" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="237.62" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.12.13 · monitoring · 19909.158 ns</title></circle>
+<path d="M441.60 237.62L610.40 226.16" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="226.16" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.12.13 · monitoring · 21585.301 ns</title></circle>
+<path d="M610.40 226.16L779.20 163.33" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="163.33" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.12.13 · monitoring · 30770.725 ns</title></circle>
+<path d="M779.20 163.33L948.00 168.65" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="168.65" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.12.13 · monitoring · 29993.082 ns</title></circle>
+<path d="M444 450h24" stroke="#21805e" stroke-width="3"/><text x="474" y="454" font-size="12">Python 3.12.13</text>
+<circle cx="272.80" cy="256.75" r="5" fill="#fff" stroke="#8457a5" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.13.13 · legacy · 17111.736 ns</title></circle>
+<path d="M272.80 256.75L441.60 238.56" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="238.56" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.13.13 · monitoring · 19771.278 ns</title></circle>
+<path d="M441.60 238.56L610.40 239.51" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="239.51" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.13.13 · monitoring · 19633.027 ns</title></circle>
+<path d="M610.40 239.51L779.20 187.69" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="187.69" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.13.13 · monitoring · 27209.067 ns</title></circle>
+<path d="M779.20 187.69L948.00 180.62" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="180.62" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.13.13 · monitoring · 28243.046 ns</title></circle>
+<path d="M614 450h24" stroke="#8457a5" stroke-width="3"/><text x="644" y="454" font-size="12">Python 3.13.13</text>
+<circle cx="441.60" cy="208.58" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.14.2 · monitoring · 24155.883 ns</title></circle>
+<path d="M441.60 208.58L610.40 210.82" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="210.82" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.14.2 · monitoring · 23827.366 ns</title></circle>
+<path d="M610.40 210.82L779.20 139.23" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="139.23" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.14.2 · monitoring · 34294.144 ns</title></circle>
+<path d="M779.20 139.23L948.00 147.81" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="147.81" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.14.2 · monitoring · 33040.324 ns</title></circle>
+<path d="M784 450h24" stroke="#a37c0b" stroke-width="3"/><text x="814" y="454" font-size="12">Python 3.14.2</text>
+<text x="104" y="508" font-size="12" fill="#536273">○ legacy    ● monitoring    |    No line across missing measurements</text></g></svg>

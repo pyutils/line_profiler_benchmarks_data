@@ -1,78 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
-<title id="title">Profiled runtime speedup vs baseline</title><desc id="desc">Fixed cohort geometric mean; missing values omitted. Open circles legacy, filled circles monitoring.</desc>
-<rect width="960" height="520" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="520" viewBox="0 0 1020 520" role="img" aria-labelledby="title desc">
+<title id="title">Profiled runtime speedup vs baseline</title><desc id="desc">Baseline: first complete target in each Python/policy/cohort; missing values omitted. Open circles legacy, filled circles monitoring.</desc>
+<rect width="1020" height="520" fill="#fff"/>
 <g font-family="system-ui, sans-serif" fill="#1d2939">
-<text x="84" y="30" font-size="23" font-weight="600">Profiled runtime speedup vs baseline</text>
-<text x="84" y="53" font-size="13">toothbrush | 10 fixed cases | auto / off / auto | higher is better</text>
-<text x="84" y="71" font-size="12" fill="#536273">Baseline: 958d4a8dfa242f6c1d601bade6d493f9f466a518 · log scale</text>
-<path d="M84 309.79H920" stroke="#dbe1e8" stroke-width="1"/>
-<text x="74" y="313.79" font-size="12" text-anchor="end">0.5×</text>
-<path d="M84 199.90H920" stroke="#dbe1e8" stroke-width="1"/>
-<text x="74" y="203.90" font-size="12" text-anchor="end">1×</text>
-<text x="84.00" y="405" text-anchor="middle" font-size="12">v4.1.3</text>
-<text x="84.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-04-28</text>
-<text x="251.20" y="405" text-anchor="middle" font-size="12">v4.2.0</text>
-<text x="251.20" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-10-12</text>
-<text x="418.40" y="405" text-anchor="middle" font-size="12">v5.0.2</text>
-<text x="418.40" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-02-18</text>
-<text x="585.60" y="405" text-anchor="middle" font-size="12">v5.1.0</text>
-<text x="585.60" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-10-18</text>
-<text x="752.80" y="405" text-anchor="middle" font-size="12">958d4a8dfa24</text>
-<text x="752.80" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-11-13</text>
-<text x="920.00" y="405" text-anchor="middle" font-size="12">HEAD</text>
-<text x="920.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-12-07</text>
-<circle cx="84.00" cy="226.21" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.1.3 · Python 3.10.16 · legacy · 0.847×</title></circle>
-<path d="M84.00 226.21L251.20 250.04" stroke="#1463a3" stroke-width="2.3" fill="none"/>
-<circle cx="251.20" cy="250.04" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.2.0 · Python 3.10.16 · legacy · 0.729×</title></circle>
-<path d="M251.20 250.04L418.40 240.59" stroke="#1463a3" stroke-width="2.3" fill="none"/>
-<circle cx="418.40" cy="240.59" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.0.2 · Python 3.10.16 · legacy · 0.774×</title></circle>
-<path d="M418.40 240.59L585.60 241.35" stroke="#1463a3" stroke-width="2.3" fill="none"/>
-<circle cx="585.60" cy="241.35" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.1.0 · Python 3.10.16 · legacy · 0.770×</title></circle>
-<path d="M585.60 241.35L752.80 199.90" stroke="#1463a3" stroke-width="2.3" fill="none"/>
-<circle cx="752.80" cy="199.90" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>958d4a8dfa24 · Python 3.10.16 · legacy · 1.000×</title></circle>
-<path d="M752.80 199.90L920.00 112.71" stroke="#1463a3" stroke-width="2.3" fill="none"/>
-<circle cx="920.00" cy="112.71" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>HEAD · Python 3.10.16 · legacy · 1.733×</title></circle>
-<path d="M84 450h24" stroke="#1463a3" stroke-width="3"/><text x="114" y="454" font-size="12">Python 3.10.16</text>
-<circle cx="84.00" cy="238.05" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.1.3 · Python 3.11.13 · legacy · 0.786×</title></circle>
-<path d="M84.00 238.05L251.20 252.57" stroke="#c14819" stroke-width="2.3" fill="none"/>
-<circle cx="251.20" cy="252.57" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.2.0 · Python 3.11.13 · legacy · 0.717×</title></circle>
-<path d="M251.20 252.57L418.40 230.12" stroke="#c14819" stroke-width="2.3" fill="none"/>
-<circle cx="418.40" cy="230.12" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.0.2 · Python 3.11.13 · legacy · 0.826×</title></circle>
-<path d="M418.40 230.12L585.60 231.13" stroke="#c14819" stroke-width="2.3" fill="none"/>
-<circle cx="585.60" cy="231.13" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.1.0 · Python 3.11.13 · legacy · 0.821×</title></circle>
-<path d="M585.60 231.13L752.80 199.90" stroke="#c14819" stroke-width="2.3" fill="none"/>
-<circle cx="752.80" cy="199.90" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>958d4a8dfa24 · Python 3.11.13 · legacy · 1.000×</title></circle>
-<path d="M752.80 199.90L920.00 101.51" stroke="#c14819" stroke-width="2.3" fill="none"/>
-<circle cx="920.00" cy="101.51" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>HEAD · Python 3.11.13 · legacy · 1.860×</title></circle>
-<path d="M234 450h24" stroke="#c14819" stroke-width="3"/><text x="264" y="454" font-size="12">Python 3.11.13</text>
-<circle cx="84.00" cy="275.23" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.1.3 · Python 3.12.13 · legacy · 0.622×</title></circle>
-<path d="M84.00 275.23L251.20 279.79" stroke="#21805e" stroke-width="2.3" fill="none"/>
-<circle cx="251.20" cy="279.79" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.2.0 · Python 3.12.13 · legacy · 0.604×</title></circle>
-<path d="M251.20 279.79L418.40 318.12" stroke="#21805e" stroke-width="2.3" fill="none"/>
-<circle cx="418.40" cy="318.12" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.0.2 · Python 3.12.13 · monitoring · 0.474×</title></circle>
-<path d="M418.40 318.12L585.60 335.18" stroke="#21805e" stroke-width="2.3" fill="none"/>
-<circle cx="585.60" cy="335.18" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.1.0 · Python 3.12.13 · monitoring · 0.426×</title></circle>
-<path d="M585.60 335.18L752.80 199.90" stroke="#21805e" stroke-width="2.3" fill="none"/>
-<circle cx="752.80" cy="199.90" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>958d4a8dfa24 · Python 3.12.13 · monitoring · 1.000×</title></circle>
-<path d="M752.80 199.90L920.00 116.64" stroke="#21805e" stroke-width="2.3" fill="none"/>
-<circle cx="920.00" cy="116.64" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>HEAD · Python 3.12.13 · monitoring · 1.691×</title></circle>
-<path d="M384 450h24" stroke="#21805e" stroke-width="3"/><text x="414" y="454" font-size="12">Python 3.12.13</text>
-<circle cx="251.20" cy="307.50" r="5" fill="#fff" stroke="#8457a5" stroke-width="2"><title>v4.2.0 · Python 3.13.13 · legacy · 0.507×</title></circle>
-<path d="M251.20 307.50L418.40 371.23" stroke="#8457a5" stroke-width="2.3" fill="none"/>
-<circle cx="418.40" cy="371.23" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.0.2 · Python 3.13.13 · monitoring · 0.339×</title></circle>
-<path d="M418.40 371.23L585.60 372.49" stroke="#8457a5" stroke-width="2.3" fill="none"/>
-<circle cx="585.60" cy="372.49" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.1.0 · Python 3.13.13 · monitoring · 0.337×</title></circle>
-<path d="M585.60 372.49L752.80 199.90" stroke="#8457a5" stroke-width="2.3" fill="none"/>
-<circle cx="752.80" cy="199.90" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>958d4a8dfa24 · Python 3.13.13 · monitoring · 1.000×</title></circle>
-<path d="M752.80 199.90L920.00 153.25" stroke="#8457a5" stroke-width="2.3" fill="none"/>
-<circle cx="920.00" cy="153.25" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>HEAD · Python 3.13.13 · monitoring · 1.342×</title></circle>
-<path d="M534 450h24" stroke="#8457a5" stroke-width="3"/><text x="564" y="454" font-size="12">Python 3.13.13</text>
-<circle cx="418.40" cy="369.43" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.0.2 · Python 3.14.2 · monitoring · 0.343×</title></circle>
-<path d="M418.40 369.43L585.60 364.94" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
-<circle cx="585.60" cy="364.94" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.1.0 · Python 3.14.2 · monitoring · 0.353×</title></circle>
-<path d="M585.60 364.94L752.80 199.90" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
-<circle cx="752.80" cy="199.90" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>958d4a8dfa24 · Python 3.14.2 · monitoring · 1.000×</title></circle>
-<path d="M752.80 199.90L920.00 143.68" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
-<circle cx="920.00" cy="143.68" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>HEAD · Python 3.14.2 · monitoring · 1.426×</title></circle>
-<path d="M684 450h24" stroke="#a37c0b" stroke-width="3"/><text x="714" y="454" font-size="12">Python 3.14.2</text>
-<text x="84" y="508" font-size="12" fill="#536273">○ legacy    ● monitoring    |    No line across missing measurements</text></g></svg>
+<text x="104" y="30" font-size="23" font-weight="600">Profiled runtime speedup vs baseline</text>
+<text x="104" y="53" font-size="13">toothbrush | 10 fixed cases | auto / off / auto | higher is better</text>
+<text x="104" y="71" font-size="12" fill="#536273">Baseline: first complete target in each Python/policy/cohort · log scale</text>
+<path d="M104 312.25H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="316.25" font-size="12" text-anchor="end">1×</text>
+<path d="M104 209.37H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="213.37" font-size="12" text-anchor="end">2×</text>
+<text x="104.00" y="405" text-anchor="middle" font-size="12">v4.1.3</text>
+<text x="104.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-04-28</text>
+<text x="272.80" y="405" text-anchor="middle" font-size="12">v4.2.0</text>
+<text x="272.80" y="422" text-anchor="middle" font-size="10" fill="#536273">2024-10-12</text>
+<text x="441.60" y="405" text-anchor="middle" font-size="12">v5.0.2</text>
+<text x="441.60" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-02-18</text>
+<text x="610.40" y="405" text-anchor="middle" font-size="12">v5.1.0</text>
+<text x="610.40" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-10-18</text>
+<text x="779.20" y="405" text-anchor="middle" font-size="12">958d4a8dfa24</text>
+<text x="779.20" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-11-13</text>
+<text x="948.00" y="405" text-anchor="middle" font-size="12">HEAD</text>
+<text x="948.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-12-07</text>
+<circle cx="104.00" cy="312.25" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.10.16 · legacy · 1.000×</title></circle>
+<path d="M104.00 312.25L272.80 334.56" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="334.56" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.10.16 · legacy · 0.860×</title></circle>
+<path d="M272.80 334.56L441.60 325.71" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="325.71" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.10.16 · legacy · 0.913×</title></circle>
+<path d="M441.60 325.71L610.40 326.42" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="326.42" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.10.16 · legacy · 0.909×</title></circle>
+<path d="M610.40 326.42L779.20 287.62" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="287.62" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.10.16 · legacy · 1.181×</title></circle>
+<path d="M779.20 287.62L948.00 205.99" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="205.99" r="5" fill="#fff" stroke="#1463a3" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.10.16 · legacy · 2.046×</title></circle>
+<path d="M104 450h24" stroke="#1463a3" stroke-width="3"/><text x="134" y="454" font-size="12">Python 3.10.16</text>
+<circle cx="104.00" cy="312.25" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.11.13 · legacy · 1.000×</title></circle>
+<path d="M104.00 312.25L272.80 325.84" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="325.84" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.11.13 · legacy · 0.913×</title></circle>
+<path d="M272.80 325.84L441.60 304.82" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="304.82" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.11.13 · legacy · 1.051×</title></circle>
+<path d="M441.60 304.82L610.40 305.77" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="305.77" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.11.13 · legacy · 1.045×</title></circle>
+<path d="M610.40 305.77L779.20 276.53" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="276.53" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.11.13 · legacy · 1.272×</title></circle>
+<path d="M779.20 276.53L948.00 184.42" stroke="#c14819" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="184.42" r="5" fill="#fff" stroke="#c14819" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.11.13 · legacy · 2.366×</title></circle>
+<path d="M274 450h24" stroke="#c14819" stroke-width="3"/><text x="304" y="454" font-size="12">Python 3.11.13</text>
+<circle cx="104.00" cy="312.25" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.1.3 (c71535662143) · Python 3.12.13 · legacy · 1.000×</title></circle>
+<path d="M104.00 312.25L272.80 316.52" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="272.80" cy="316.52" r="5" fill="#fff" stroke="#21805e" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.12.13 · legacy · 0.972×</title></circle>
+<path d="M272.80 316.52L441.60 352.41" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="352.41" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.12.13 · monitoring · 0.763×</title></circle>
+<path d="M441.60 352.41L610.40 368.38" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="368.38" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.12.13 · monitoring · 0.685×</title></circle>
+<path d="M610.40 368.38L779.20 241.73" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="241.73" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.12.13 · monitoring · 1.608×</title></circle>
+<path d="M779.20 241.73L948.00 163.78" stroke="#21805e" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="163.78" r="5" fill="#21805e" stroke="#21805e" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.12.13 · monitoring · 2.719×</title></circle>
+<path d="M444 450h24" stroke="#21805e" stroke-width="3"/><text x="474" y="454" font-size="12">Python 3.12.13</text>
+<circle cx="272.80" cy="312.25" r="5" fill="#fff" stroke="#8457a5" stroke-width="2"><title>v4.2.0 (a646bf0f9ab3) · Python 3.13.13 · legacy · 1.000×</title></circle>
+<path d="M272.80 312.25L441.60 371.92" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="441.60" cy="371.92" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.13.13 · monitoring · 0.669×</title></circle>
+<path d="M441.60 371.92L610.40 373.09" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="373.09" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.13.13 · monitoring · 0.664×</title></circle>
+<path d="M610.40 373.09L779.20 211.52" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="211.52" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.13.13 · monitoring · 1.971×</title></circle>
+<path d="M779.20 211.52L948.00 167.84" stroke="#8457a5" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="167.84" r="5" fill="#8457a5" stroke="#8457a5" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.13.13 · monitoring · 2.646×</title></circle>
+<path d="M614 450h24" stroke="#8457a5" stroke-width="3"/><text x="644" y="454" font-size="12">Python 3.13.13</text>
+<circle cx="441.60" cy="312.25" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.0.2 (8929fcd3c7cf) · Python 3.14.2 · monitoring · 1.000×</title></circle>
+<path d="M441.60 312.25L610.40 308.05" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="610.40" cy="308.05" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>v5.1.0 (d3400d7f458b) · Python 3.14.2 · monitoring · 1.029×</title></circle>
+<path d="M610.40 308.05L779.20 153.54" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="779.20" cy="153.54" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.14.2 · monitoring · 2.913×</title></circle>
+<path d="M779.20 153.54L948.00 100.91" stroke="#a37c0b" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="100.91" r="5" fill="#a37c0b" stroke="#a37c0b" stroke-width="2"><title>HEAD (7f9e6a1e1325) · Python 3.14.2 · monitoring · 4.154×</title></circle>
+<path d="M784 450h24" stroke="#a37c0b" stroke-width="3"/><text x="814" y="454" font-size="12">Python 3.14.2</text>
+<text x="104" y="508" font-size="12" fill="#536273">○ legacy    ● monitoring    |    No line across missing measurements</text></g></svg>
