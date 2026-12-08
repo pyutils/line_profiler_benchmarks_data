@@ -3,19 +3,37 @@
     {
       "attempts": 1,
       "backend": "auto",
+      "counts": {
+        "error": 2,
+        "invalid": 0,
+        "ok": 19,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T01_27_23.139852_00_00-958d4a8dfa242f6c-c6a9f8833d344f8fa477c97d697df4e9.json",
       "id": "0424004ea26657de",
       "python": 0,
-      "status": "running",
+      "run_id": "c6a9f8833d344f8fa477c97d697df4e9",
+      "status": "measured",
       "target": 0,
       "tsc": "auto",
       "wrap": "off"
     },
     {
-      "attempts": 0,
+      "attempts": 1,
       "backend": "auto",
+      "counts": {
+        "error": 2,
+        "invalid": 0,
+        "ok": 19,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T01_36_36.164699_00_00-7f9e6a1e1325e445-83e6fb60a4e344afb1ecd8423e993e9a.json",
       "id": "a4bfe0ad2a3a1537",
       "python": 0,
-      "status": "pending",
+      "run_id": "83e6fb60a4e344afb1ecd8423e993e9a",
+      "status": "measured",
       "target": 1,
       "tsc": "auto",
       "wrap": "off"

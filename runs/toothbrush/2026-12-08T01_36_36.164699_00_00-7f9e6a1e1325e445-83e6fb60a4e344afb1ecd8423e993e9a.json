@@ -1,0 +1,927 @@
+{
+  "cases": [
+    {
+      "backend": "monitoring",
+      "case_id": "259f1b94f17ce4479537bd2981f29acee0bad0d5c4b8240b00b9274f81a5d9fe",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "registered_10",
+      "operation": "registered",
+      "pairs": [
+        {
+          "control_ns": 328719,
+          "profiled_ns": 1573953
+        },
+        {
+          "control_ns": 364451,
+          "profiled_ns": 1533598
+        },
+        {
+          "control_ns": 356630,
+          "profiled_ns": 1692829
+        },
+        {
+          "control_ns": 383532,
+          "profiled_ns": 1625773
+        },
+        {
+          "control_ns": 347617,
+          "profiled_ns": 1639574
+        },
+        {
+          "control_ns": 347585,
+          "profiled_ns": 1562218
+        },
+        {
+          "control_ns": 360566,
+          "profiled_ns": 1652647
+        }
+      ],
+      "parameter": 10,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "aea94ab3a7fe029310e5169f8102c8410ade7cda5fe92c545afc889e77f2fb93",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "registered_100",
+      "operation": "registered",
+      "pairs": [
+        {
+          "control_ns": 384906,
+          "profiled_ns": 1669776
+        },
+        {
+          "control_ns": 394674,
+          "profiled_ns": 1668979
+        },
+        {
+          "control_ns": 377195,
+          "profiled_ns": 1659227
+        },
+        {
+          "control_ns": 365705,
+          "profiled_ns": 1686355
+        },
+        {
+          "control_ns": 348999,
+          "profiled_ns": 1810075
+        },
+        {
+          "control_ns": 380995,
+          "profiled_ns": 1877406
+        },
+        {
+          "control_ns": 666755,
+          "profiled_ns": 3000420
+        }
+      ],
+      "parameter": 100,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "383fb06c15228d01b987aa88dc4efc0d5068f042b4d058c52612d32bbeca2b0e",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "registered_1000",
+      "operation": "registered",
+      "pairs": [
+        {
+          "control_ns": 356829,
+          "profiled_ns": 1738928
+        },
+        {
+          "control_ns": 371771,
+          "profiled_ns": 1805520
+        },
+        {
+          "control_ns": 404399,
+          "profiled_ns": 1961751
+        },
+        {
+          "control_ns": 593692,
+          "profiled_ns": 2051201
+        },
+        {
+          "control_ns": 384778,
+          "profiled_ns": 1988571
+        },
+        {
+          "control_ns": 461220,
+          "profiled_ns": 1995270
+        },
+        {
+          "control_ns": 378500,
+          "profiled_ns": 1947240
+        }
+      ],
+      "parameter": 1000,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "case_id": "5e4e9558a9312feed4f5b5ac48379df2663ca0b8c307c8f394b7b83ba9fdd294",
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "registered_10000",
+      "operation": "registered",
+      "pairs": [],
+      "parameter": 10000,
+      "reason": "Command '['/tmp/lpbench-campaign-6c0_dqjf/venv/bin/python', '-m', 'lpbench.advanced_worker', '--case', 'registered_10000', '--samples', '7', '--warmups', '2', '--scale', '1.0']' timed out after 180.0 seconds",
+      "status": "error"
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "5431d3e1a9b2e2e7270cd5484e449a0be06ffda462b116bf1cbdfda60e0e7316",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "active_10",
+      "operation": "active",
+      "pairs": [
+        {
+          "control_ns": 303484,
+          "profiled_ns": 1606780
+        },
+        {
+          "control_ns": 319848,
+          "profiled_ns": 1512245
+        },
+        {
+          "control_ns": 301145,
+          "profiled_ns": 1858651
+        },
+        {
+          "control_ns": 449230,
+          "profiled_ns": 1591128
+        },
+        {
+          "control_ns": 303468,
+          "profiled_ns": 1620205
+        },
+        {
+          "control_ns": 327338,
+          "profiled_ns": 1591304
+        },
+        {
+          "control_ns": 304301,
+          "profiled_ns": 1579146
+        }
+      ],
+      "parameter": 10,
+      "status": "ok",
+      "timer": "used",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "128edfd2768e628deee5431c0da519c4d9d66b9d9284591dfbacca4b648ad19f",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "active_100",
+      "operation": "active",
+      "pairs": [
+        {
+          "control_ns": 269099,
+          "profiled_ns": 2983860
+        },
+        {
+          "control_ns": 236443,
+          "profiled_ns": 3126478
+        },
+        {
+          "control_ns": 267170,
+          "profiled_ns": 4078374
+        },
+        {
+          "control_ns": 284411,
+          "profiled_ns": 4302665
+        },
+        {
+          "control_ns": 279074,
+          "profiled_ns": 5225519
+        },
+        {
+          "control_ns": 238582,
+          "profiled_ns": 5502874
+        },
+        {
+          "control_ns": 279772,
+          "profiled_ns": 6129771
+        }
+      ],
+      "parameter": 100,
+      "status": "ok",
+      "timer": "used",
+      "units": 100,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "bc0f8fbc3fca220cb9a7d736049adaaae79ab8b54081dc4fb1bdd201d557c75a",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "active_1000",
+      "operation": "active",
+      "pairs": [
+        {
+          "control_ns": 375170,
+          "profiled_ns": 148039615
+        },
+        {
+          "control_ns": 372757,
+          "profiled_ns": 177120715
+        },
+        {
+          "control_ns": 395165,
+          "profiled_ns": 255927938
+        },
+        {
+          "control_ns": 404604,
+          "profiled_ns": 286345296
+        },
+        {
+          "control_ns": 393299,
+          "profiled_ns": 362319800
+        },
+        {
+          "control_ns": 432484,
+          "profiled_ns": 392009200
+        },
+        {
+          "control_ns": 397587,
+          "profiled_ns": 470582789
+        }
+      ],
+      "parameter": 1000,
+      "status": "ok",
+      "timer": "used",
+      "units": 10,
+      "warnings": []
+    },
+    {
+      "case_id": "1922a462612ba47b22b2952f3cb91abb9aff36f5edf351c780fdd95885a27e87",
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "active_10000",
+      "operation": "active",
+      "pairs": [],
+      "parameter": 10000,
+      "reason": "Command '['/tmp/lpbench-campaign-6c0_dqjf/venv/bin/python', '-m', 'lpbench.advanced_worker', '--case', 'active_10000', '--samples', '7', '--warmups', '2', '--scale', '1.0']' timed out after 180.0 seconds",
+      "status": "error"
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "5e7b943bd84388e85e63545543ba34bde44eb144e1f2fa44c4ed15ee88708d83",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "dense_10",
+      "operation": "dense",
+      "pairs": [
+        {
+          "control_ns": 128427,
+          "profiled_ns": 582637
+        },
+        {
+          "control_ns": 136841,
+          "profiled_ns": 591550
+        },
+        {
+          "control_ns": 124782,
+          "profiled_ns": 667528
+        },
+        {
+          "control_ns": 127976,
+          "profiled_ns": 652909
+        },
+        {
+          "control_ns": 126070,
+          "profiled_ns": 590843
+        },
+        {
+          "control_ns": 129513,
+          "profiled_ns": 656767
+        },
+        {
+          "control_ns": 120485,
+          "profiled_ns": 636610
+        }
+      ],
+      "parameter": 10,
+      "status": "ok",
+      "timer": "used",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "faaa73dc5965a611ee0dcdde71b61d7571b61365452207939de52cbc4a6d9fff",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "dense_100",
+      "operation": "dense",
+      "pairs": [
+        {
+          "control_ns": 61547,
+          "profiled_ns": 446979
+        },
+        {
+          "control_ns": 59017,
+          "profiled_ns": 493148
+        },
+        {
+          "control_ns": 59023,
+          "profiled_ns": 453388
+        },
+        {
+          "control_ns": 58933,
+          "profiled_ns": 447452
+        },
+        {
+          "control_ns": 57697,
+          "profiled_ns": 559553
+        },
+        {
+          "control_ns": 59263,
+          "profiled_ns": 471050
+        },
+        {
+          "control_ns": 58158,
+          "profiled_ns": 442834
+        }
+      ],
+      "parameter": 100,
+      "status": "ok",
+      "timer": "used",
+      "units": 100,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "3068e4308953564d7cbbe8bd4912123c99c47da411853aa8835201d1018fee45",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "dense_1000",
+      "operation": "dense",
+      "pairs": [
+        {
+          "control_ns": 106371,
+          "profiled_ns": 669560
+        },
+        {
+          "control_ns": 96046,
+          "profiled_ns": 790464
+        },
+        {
+          "control_ns": 120959,
+          "profiled_ns": 719068
+        },
+        {
+          "control_ns": 97424,
+          "profiled_ns": 657606
+        },
+        {
+          "control_ns": 99782,
+          "profiled_ns": 670326
+        },
+        {
+          "control_ns": 109752,
+          "profiled_ns": 716768
+        },
+        {
+          "control_ns": 95630,
+          "profiled_ns": 654878
+        }
+      ],
+      "parameter": 1000,
+      "status": "ok",
+      "timer": "used",
+      "units": 10,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "db93d82c91f9d9c1865e2fb6c571fbcf6cdc73697f65f84a61d117a927ab54ae",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "dense_10000",
+      "operation": "dense",
+      "pairs": [
+        {
+          "control_ns": 155737,
+          "profiled_ns": 1717195
+        },
+        {
+          "control_ns": 160680,
+          "profiled_ns": 1814715
+        },
+        {
+          "control_ns": 160215,
+          "profiled_ns": 1824080
+        },
+        {
+          "control_ns": 156583,
+          "profiled_ns": 1911456
+        },
+        {
+          "control_ns": 174850,
+          "profiled_ns": 1813462
+        },
+        {
+          "control_ns": 163051,
+          "profiled_ns": 1782581
+        },
+        {
+          "control_ns": 157004,
+          "profiled_ns": 2020320
+        }
+      ],
+      "parameter": 10000,
+      "status": "ok",
+      "timer": "used",
+      "units": 1,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "6c494861fc5bc6a60187457b5ea3565f77d8c01501e29edb138779b303b4f393",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "sparse_10",
+      "operation": "sparse",
+      "pairs": [
+        {
+          "control_ns": 130899,
+          "profiled_ns": 654668
+        },
+        {
+          "control_ns": 131990,
+          "profiled_ns": 628258
+        },
+        {
+          "control_ns": 130522,
+          "profiled_ns": 643322
+        },
+        {
+          "control_ns": 141612,
+          "profiled_ns": 635510
+        },
+        {
+          "control_ns": 127651,
+          "profiled_ns": 599297
+        },
+        {
+          "control_ns": 137336,
+          "profiled_ns": 690531
+        },
+        {
+          "control_ns": 126085,
+          "profiled_ns": 629551
+        }
+      ],
+      "parameter": 10,
+      "status": "ok",
+      "timer": "used",
+      "units": 1000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "2f30d9b70d925320c3d591183d3b4dbfecf51e9c1f05769a80002276ceeedd9b",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "sparse_100",
+      "operation": "sparse",
+      "pairs": [
+        {
+          "control_ns": 63478,
+          "profiled_ns": 623719
+        },
+        {
+          "control_ns": 79261,
+          "profiled_ns": 615005
+        },
+        {
+          "control_ns": 57822,
+          "profiled_ns": 625597
+        },
+        {
+          "control_ns": 60506,
+          "profiled_ns": 596219
+        },
+        {
+          "control_ns": 57677,
+          "profiled_ns": 569316
+        },
+        {
+          "control_ns": 59164,
+          "profiled_ns": 607170
+        },
+        {
+          "control_ns": 70329,
+          "profiled_ns": 614711
+        }
+      ],
+      "parameter": 100,
+      "status": "ok",
+      "timer": "used",
+      "units": 100,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "fa4eb96f5d33f53a8beaf0719ff21290ec1294f6fc27d10aefb4bc08969977ff",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "sparse_1000",
+      "operation": "sparse",
+      "pairs": [
+        {
+          "control_ns": 103315,
+          "profiled_ns": 975973
+        },
+        {
+          "control_ns": 106565,
+          "profiled_ns": 938888
+        },
+        {
+          "control_ns": 98231,
+          "profiled_ns": 912973
+        },
+        {
+          "control_ns": 103888,
+          "profiled_ns": 977570
+        },
+        {
+          "control_ns": 101571,
+          "profiled_ns": 1008635
+        },
+        {
+          "control_ns": 102428,
+          "profiled_ns": 922643
+        },
+        {
+          "control_ns": 106432,
+          "profiled_ns": 981429
+        }
+      ],
+      "parameter": 1000,
+      "status": "ok",
+      "timer": "used",
+      "units": 10,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "ae8142eccea1b03171ea381d4bcc7b4e03e1612cec811de93436704d2d20b439",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "sparse_10000",
+      "operation": "sparse",
+      "pairs": [
+        {
+          "control_ns": 167008,
+          "profiled_ns": 2280009
+        },
+        {
+          "control_ns": 149386,
+          "profiled_ns": 2076889
+        },
+        {
+          "control_ns": 170743,
+          "profiled_ns": 2034125
+        },
+        {
+          "control_ns": 162870,
+          "profiled_ns": 2084669
+        },
+        {
+          "control_ns": 160530,
+          "profiled_ns": 2100923
+        },
+        {
+          "control_ns": 158177,
+          "profiled_ns": 2153264
+        },
+        {
+          "control_ns": 147162,
+          "profiled_ns": 2063072
+        }
+      ],
+      "parameter": 10000,
+      "status": "ok",
+      "timer": "used",
+      "units": 1,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "e12897c885e71d38981de63368fed98a5b5bd005e16e4317a6790a1bebf98a12",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "selective_0",
+      "operation": "selective",
+      "pairs": [
+        {
+          "control_ns": 352308,
+          "profiled_ns": 395870
+        },
+        {
+          "control_ns": 353926,
+          "profiled_ns": 417735
+        },
+        {
+          "control_ns": 382567,
+          "profiled_ns": 385508
+        },
+        {
+          "control_ns": 387685,
+          "profiled_ns": 415004
+        },
+        {
+          "control_ns": 358091,
+          "profiled_ns": 446405
+        },
+        {
+          "control_ns": 402342,
+          "profiled_ns": 417621
+        },
+        {
+          "control_ns": 353985,
+          "profiled_ns": 449596
+        }
+      ],
+      "parameter": 0,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "319e256b4b376fd6d666c9c42f33c1aab722dffd557dadf0f611c9b02bed4413",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "selective_1",
+      "operation": "selective",
+      "pairs": [
+        {
+          "control_ns": 421153,
+          "profiled_ns": 428644
+        },
+        {
+          "control_ns": 418894,
+          "profiled_ns": 413236
+        },
+        {
+          "control_ns": 355835,
+          "profiled_ns": 448554
+        },
+        {
+          "control_ns": 396375,
+          "profiled_ns": 412868
+        },
+        {
+          "control_ns": 380416,
+          "profiled_ns": 427706
+        },
+        {
+          "control_ns": 351633,
+          "profiled_ns": 456267
+        },
+        {
+          "control_ns": 375133,
+          "profiled_ns": 424746
+        }
+      ],
+      "parameter": 1,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "50c1601a38f1e31ad764dbca8666e47268fa69e413f8fc831f70655c9984d4a7",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "selective_10",
+      "operation": "selective",
+      "pairs": [
+        {
+          "control_ns": 372662,
+          "profiled_ns": 487607
+        },
+        {
+          "control_ns": 374270,
+          "profiled_ns": 545066
+        },
+        {
+          "control_ns": 376825,
+          "profiled_ns": 517094
+        },
+        {
+          "control_ns": 389143,
+          "profiled_ns": 484267
+        },
+        {
+          "control_ns": 375991,
+          "profiled_ns": 538689
+        },
+        {
+          "control_ns": 361615,
+          "profiled_ns": 544917
+        },
+        {
+          "control_ns": 387810,
+          "profiled_ns": 525581
+        }
+      ],
+      "parameter": 10,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "c6f578f3e1097b896dcf7c0701806020b8915dcf0a3960ea84a85aa62978f24f",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "selective_50",
+      "operation": "selective",
+      "pairs": [
+        {
+          "control_ns": 404648,
+          "profiled_ns": 838182
+        },
+        {
+          "control_ns": 396390,
+          "profiled_ns": 849100
+        },
+        {
+          "control_ns": 430980,
+          "profiled_ns": 849659
+        },
+        {
+          "control_ns": 380039,
+          "profiled_ns": 823051
+        },
+        {
+          "control_ns": 410239,
+          "profiled_ns": 899758
+        },
+        {
+          "control_ns": 413887,
+          "profiled_ns": 870457
+        },
+        {
+          "control_ns": 404588,
+          "profiled_ns": 918894
+        }
+      ],
+      "parameter": 50,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "case_id": "bf1255cef5e630b9de15dea60a2fe3e2fd0c9719348d8b3704c8328d3aa42314",
+      "checks": [],
+      "family": "scaling",
+      "measurement_kind": "timing",
+      "name": "selective_100",
+      "operation": "selective",
+      "pairs": [
+        {
+          "control_ns": 416272,
+          "profiled_ns": 1367334
+        },
+        {
+          "control_ns": 422187,
+          "profiled_ns": 1351547
+        },
+        {
+          "control_ns": 438878,
+          "profiled_ns": 1354173
+        },
+        {
+          "control_ns": 424559,
+          "profiled_ns": 1337071
+        },
+        {
+          "control_ns": 425587,
+          "profiled_ns": 1315271
+        },
+        {
+          "control_ns": 403191,
+          "profiled_ns": 1324801
+        },
+        {
+          "control_ns": 429927,
+          "profiled_ns": 1304961
+        }
+      ],
+      "parameter": 100,
+      "status": "ok",
+      "timer": "used",
+      "units": 10000,
+      "warnings": []
+    }
+  ],
+  "config": {
+    "backend": "monitoring",
+    "samples": 7,
+    "scale": 1.0,
+    "tsc": "auto",
+    "warmups": 2,
+    "wrap": "off"
+  },
+  "environment": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "architecture": "x86_64",
+    "compiler": "Clang 22.1.3 ",
+    "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+    "cpu_governor": "powersave",
+    "free_threaded_build": false,
+    "implementation": "CPython",
+    "kernel": "6.8.0-151-generic",
+    "logical_cpu_count": 16,
+    "os": "Linux",
+    "python": "3.13.13",
+    "python_build": [
+      "main",
+      "May  4 2026 21:09:13"
+    ]
+  },
+  "kind": "measurement",
+  "machine": "toothbrush",
+  "run_id": "83e6fb60a4e344afb1ecd8423e993e9a",
+  "schema_version": 1,
+  "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+  "suite_version": "0.1.0",
+  "target": {
+    "backend": "monitoring",
+    "build_toolchain": {
+      "Cython": "3.2.4",
+      "setuptools": "82.0.1",
+      "wheel": "0.46.3"
+    },
+    "campaign_id": "1781a1bea4cb44e09dc2856ea13a2d58",
+    "commit_date": "2026-12-07T15:51:05-05:00",
+    "fixture_build": "not-requested",
+    "provenance": "built-from-git",
+    "ref": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+    "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+    "version": "5.1.0",
+    "wrap_supported": true
+  },
+  "timestamp_utc": "2026-12-08T01:36:36.164699+00:00"
+}
