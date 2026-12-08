@@ -61,32 +61,34 @@ Geometric mean of per-case median paired profiled/control runtime ratios (lower 
 
 ## Individual workloads
 
-Each plot uses only valid observations of the same workload definition. Added time is the median paired difference divided by that workload's units; negative values are retained. Units differ by workload.
+Each plot uses only valid observations of the same workload definition. Added time is the median paired difference divided by that workload's units; negative values are retained. Units differ by workload. API operations use latency; memory uses differential RSS.
 
 ### auto / off / auto
 
-| Workload | Slowdown | Added ns / unit |
+| Workload | Metric | Plots |
 |---|---|---|
-| `tight_loop` | [plot](cases/tight_loop-slowdown.svg) | [plot](cases/tight_loop-added-per-unit.svg) |
-| `many_calls` | [plot](cases/many_calls-slowdown.svg) | [plot](cases/many_calls-added-per-unit.svg) |
-| `calls_unprofiled` | [plot](cases/calls_unprofiled-slowdown.svg) | [plot](cases/calls_unprofiled-added-per-unit.svg) |
-| `recursive` | [plot](cases/recursive-slowdown.svg) | [plot](cases/recursive-added-per-unit.svg) |
-| `shallow_after_deep` | [plot](cases/shallow_after_deep-slowdown.svg) | [plot](cases/shallow_after_deep-added-per-unit.svg) |
-| `generators` | [plot](cases/generators-slowdown.svg) | [plot](cases/generators-added-per-unit.svg) |
-| `hot_decorated` | [plot](cases/hot_decorated-slowdown.svg) | [plot](cases/hot_decorated-added-per-unit.svg) |
-| `wrap_both` | [plot](cases/wrap_both-slowdown.svg) | [plot](cases/wrap_both-added-per-unit.svg) |
-| `async_calls` | [plot](cases/async_calls-slowdown.svg) | [plot](cases/async_calls-added-per-unit.svg) |
-| `async_tasks` | [plot](cases/async_tasks-slowdown.svg) | [plot](cases/async_tasks-added-per-unit.svg) |
-| `threads_8` | [plot](cases/threads_8-slowdown.svg) | [plot](cases/threads_8-added-per-unit.svg) |
-| `threads_64` | [plot](cases/threads_64-slowdown.svg) | [plot](cases/threads_64-added-per-unit.svg) |
-| `thread_churn` | [plot](cases/thread_churn-slowdown.svg) | [plot](cases/thread_churn-added-per-unit.svg) |
-| `threads_distinct` | [plot](cases/threads_distinct-slowdown.svg) | [plot](cases/threads_distinct-added-per-unit.svg) |
-| `cy_tight_loop` | [plot](cases/cy_tight_loop-slowdown.svg) | [plot](cases/cy_tight_loop-added-per-unit.svg) |
-| `cy_many_calls` | [plot](cases/cy_many_calls-slowdown.svg) | [plot](cases/cy_many_calls-added-per-unit.svg) |
-| `cy_recursive` | [plot](cases/cy_recursive-slowdown.svg) | [plot](cases/cy_recursive-added-per-unit.svg) |
-| `enable_disable` | [plot](cases/enable_disable-slowdown.svg) | [plot](cases/enable_disable-added-per-unit.svg) |
-| `import_time` | [plot](cases/import_time-slowdown.svg) | [plot](cases/import_time-added-per-unit.svg) |
-| `first_profiler` | [plot](cases/first_profiler-slowdown.svg) | [plot](cases/first_profiler-added-per-unit.svg) |
+| `tight_loop` | timing | [slowdown](cases/tight_loop-slowdown.svg), [added-per-unit](cases/tight_loop-added-per-unit.svg) |
+| `many_calls` | timing | [slowdown](cases/many_calls-slowdown.svg), [added-per-unit](cases/many_calls-added-per-unit.svg) |
+| `calls_unprofiled` | timing | [slowdown](cases/calls_unprofiled-slowdown.svg), [added-per-unit](cases/calls_unprofiled-added-per-unit.svg) |
+| `recursive` | timing | [slowdown](cases/recursive-slowdown.svg), [added-per-unit](cases/recursive-added-per-unit.svg) |
+| `shallow_after_deep` | timing | [slowdown](cases/shallow_after_deep-slowdown.svg), [added-per-unit](cases/shallow_after_deep-added-per-unit.svg) |
+| `generators` | timing | [slowdown](cases/generators-slowdown.svg), [added-per-unit](cases/generators-added-per-unit.svg) |
+| `hot_decorated` | timing | [slowdown](cases/hot_decorated-slowdown.svg), [added-per-unit](cases/hot_decorated-added-per-unit.svg) |
+| `wrap_both` | timing | [slowdown](cases/wrap_both-slowdown.svg), [added-per-unit](cases/wrap_both-added-per-unit.svg) |
+| `async_calls` | timing | [slowdown](cases/async_calls-slowdown.svg), [added-per-unit](cases/async_calls-added-per-unit.svg) |
+| `async_tasks` | timing | [slowdown](cases/async_tasks-slowdown.svg), [added-per-unit](cases/async_tasks-added-per-unit.svg) |
+| `threads_8` | timing | [slowdown](cases/threads_8-slowdown.svg), [added-per-unit](cases/threads_8-added-per-unit.svg) |
+| `threads_64` | timing | [slowdown](cases/threads_64-slowdown.svg), [added-per-unit](cases/threads_64-added-per-unit.svg) |
+| `thread_churn` | timing | [slowdown](cases/thread_churn-slowdown.svg), [added-per-unit](cases/thread_churn-added-per-unit.svg) |
+| `threads_distinct` | timing | [slowdown](cases/threads_distinct-slowdown.svg), [added-per-unit](cases/threads_distinct-added-per-unit.svg) |
+| `cy_tight_loop` | timing | [slowdown](cases/cy_tight_loop-slowdown.svg), [added-per-unit](cases/cy_tight_loop-added-per-unit.svg) |
+| `cy_many_calls` | timing | [slowdown](cases/cy_many_calls-slowdown.svg), [added-per-unit](cases/cy_many_calls-added-per-unit.svg) |
+| `cy_recursive` | timing | [slowdown](cases/cy_recursive-slowdown.svg), [added-per-unit](cases/cy_recursive-added-per-unit.svg) |
+| `enable_disable` | timing | [slowdown](cases/enable_disable-slowdown.svg), [added-per-unit](cases/enable_disable-added-per-unit.svg) |
+| `import_time` | timing | [slowdown](cases/import_time-slowdown.svg), [added-per-unit](cases/import_time-added-per-unit.svg) |
+| `first_profiler` | timing | [slowdown](cases/first_profiler-slowdown.svg), [added-per-unit](cases/first_profiler-added-per-unit.svg) |
+
+API: median operation duration against a no-op control, not a slowdown. Memory: signed median differential RSS growth in independent fresh processes, not a Python allocation count.
 
 Speedups use the geometric mean of matched baseline/current case medians (higher is better). Baseline: `first complete target in each Python/policy/cohort`. Added-time speedup is blank if any matched case has nonpositive paired median overhead. An interpreter column is descriptive across release/backend changes; do not pool columns.
 

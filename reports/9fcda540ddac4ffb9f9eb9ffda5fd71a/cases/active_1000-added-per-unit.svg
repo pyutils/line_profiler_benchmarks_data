@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="520" viewBox="0 0 1020 520" role="img" aria-labelledby="title desc">
+<title id="title">active_1000: Additional profiling time per workload unit</title><desc id="desc">Median paired (profiled − control) / workload units; missing values omitted. Open circles legacy, filled circles monitoring.</desc>
+<rect width="1020" height="520" fill="#fff"/>
+<g font-family="system-ui, sans-serif" fill="#1d2939">
+<text x="104" y="30" font-size="23" font-weight="600">active_1000: Additional profiling time per workload unit</text>
+<text x="104" y="53" font-size="13">namek | one workload | auto / off / auto | lower is better</text>
+<text x="104" y="71" font-size="12" fill="#536273">Median paired (profiled − control) / workload units · linear scale</text>
+<path d="M104 371.26H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="375.26" font-size="12" text-anchor="end">0 ns</text>
+<path d="M104 281.75H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="285.75" font-size="12" text-anchor="end">2e+07 ns</text>
+<path d="M104 192.25H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="196.25" font-size="12" text-anchor="end">4e+07 ns</text>
+<path d="M104 102.74H948" stroke="#dbe1e8" stroke-width="1"/>
+<text x="94" y="106.74" font-size="12" text-anchor="end">6e+07 ns</text>
+<text x="104.00" y="405" text-anchor="middle" font-size="12">958d4a8dfa24</text>
+<text x="104.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-11-13</text>
+<text x="948.00" y="405" text-anchor="middle" font-size="12">7f9e6a1e1325</text>
+<text x="948.00" y="422" text-anchor="middle" font-size="10" fill="#536273">2026-12-07</text>
+<circle cx="104.00" cy="144.90" r="5" fill="#1463a3" stroke="#1463a3" stroke-width="2"><title>958d4a8dfa24 (958d4a8dfa24) · Python 3.13.13 · monitoring · 50580417.600 ns</title></circle>
+<path d="M104.00 144.90L948.00 147.96" stroke="#1463a3" stroke-width="2.3" fill="none"/>
+<circle cx="948.00" cy="147.96" r="5" fill="#1463a3" stroke="#1463a3" stroke-width="2"><title>7f9e6a1e1325 (7f9e6a1e1325) · Python 3.13.13 · monitoring · 49895974.200 ns</title></circle>
+<path d="M104 450h24" stroke="#1463a3" stroke-width="3"/><text x="134" y="454" font-size="12">Python 3.13.13</text>
+<text x="104" y="508" font-size="12" fill="#536273">○ legacy    ● monitoring    |    No line across missing measurements</text></g></svg>

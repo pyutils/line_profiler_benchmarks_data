@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390" viewBox="0 0 840 390" role="img">
+<title>registered scaling / Python 3.13.13 / auto/off/auto</title><rect width="100%" height="100%" fill="white"/><g font-family="sans-serif" fill="#1d2939">
+<text x="75" y="28" font-size="18">registered scaling / Python 3.13.13 / auto/off/auto</text>
+<path d="M75 290.00H785" stroke="#ddd"/>
+<text x="67" y="294.00" text-anchor="end" font-size="12">0.00×</text>
+<path d="M75 231.75H785" stroke="#ddd"/>
+<text x="67" y="235.75" text-anchor="end" font-size="12">2.44×</text>
+<path d="M75 173.50H785" stroke="#ddd"/>
+<text x="67" y="177.50" text-anchor="end" font-size="12">4.87×</text>
+<path d="M75 115.25H785" stroke="#ddd"/>
+<text x="67" y="119.25" text-anchor="end" font-size="12">7.31×</text>
+<path d="M75 57.00H785" stroke="#ddd"/>
+<text x="67" y="61.00" text-anchor="end" font-size="12">9.75×</text>
+<text x="75.00" y="310" font-size="12" text-anchor="middle">10</text>
+<text x="311.67" y="310" font-size="12" text-anchor="middle">100</text>
+<text x="548.33" y="310" font-size="12" text-anchor="middle">1000</text>
+<text x="785.00" y="310" font-size="12" text-anchor="middle">10000</text>
+<circle cx="75.00" cy="92.73" r="4" fill="#1463a3"><title>10: 8.252×</title></circle>
+<path d="M75.00 92.73L311.67 90.58" fill="none" stroke="#1463a3" stroke-width="2"/>
+<circle cx="311.67" cy="90.58" r="4" fill="#1463a3"><title>100: 8.342×</title></circle>
+<path d="M311.67 90.58L548.33 78.18" fill="none" stroke="#1463a3" stroke-width="2"/>
+<circle cx="548.33" cy="78.18" r="4" fill="#1463a3"><title>1000: 8.860×</title></circle>
+<path d="M75 338h18" stroke="#1463a3" stroke-width="3"/><text x="99" y="342" font-size="12">958d4a8dfa242f6c1d</text>
+<circle cx="75.00" cy="202.64" r="4" fill="#c14819"><title>10: 3.654×</title></circle>
+<path d="M75.00 202.64L311.67 200.12" fill="none" stroke="#c14819" stroke-width="2"/>
+<circle cx="311.67" cy="200.12" r="4" fill="#c14819"><title>100: 3.760×</title></circle>
+<path d="M311.67 200.12L548.33 191.81" fill="none" stroke="#c14819" stroke-width="2"/>
+<circle cx="548.33" cy="191.81" r="4" fill="#c14819"><title>1000: 4.107×</title></circle>
+<path d="M315 338h18" stroke="#c14819" stroke-width="3"/><text x="339" y="342" font-size="12">7f9e6a1e1325e4450f</text>
+</g></svg>

@@ -79,15 +79,17 @@ Geometric mean of per-case median paired profiled/control runtime ratios (lower 
 
 ## Individual workloads
 
-Each plot uses only valid observations of the same workload definition. Added time is the median paired difference divided by that workload's units; negative values are retained. Units differ by workload.
+Each plot uses only valid observations of the same workload definition. Added time is the median paired difference divided by that workload's units; negative values are retained. Units differ by workload. API operations use latency; memory uses differential RSS.
 
 ### auto / off / auto
 
-| Workload | Slowdown | Added ns / unit |
+| Workload | Metric | Plots |
 |---|---|---|
-| `tight_loop` | [plot](cases/tight_loop-slowdown.svg) | [plot](cases/tight_loop-added-per-unit.svg) |
-| `many_calls` | [plot](cases/many_calls-slowdown.svg) | [plot](cases/many_calls-added-per-unit.svg) |
-| `calls_unprofiled` | [plot](cases/calls_unprofiled-slowdown.svg) | [plot](cases/calls_unprofiled-added-per-unit.svg) |
+| `tight_loop` | timing | [slowdown](cases/tight_loop-slowdown.svg), [added-per-unit](cases/tight_loop-added-per-unit.svg) |
+| `many_calls` | timing | [slowdown](cases/many_calls-slowdown.svg), [added-per-unit](cases/many_calls-added-per-unit.svg) |
+| `calls_unprofiled` | timing | [slowdown](cases/calls_unprofiled-slowdown.svg), [added-per-unit](cases/calls_unprofiled-added-per-unit.svg) |
+
+API: median operation duration against a no-op control, not a slowdown. Memory: signed median differential RSS growth in independent fresh processes, not a Python allocation count.
 
 Speedups use the geometric mean of matched baseline/current case medians (higher is better). Baseline: `first complete target in each Python/policy/cohort`. Added-time speedup is blank if any matched case has nonpositive paired median overhead. An interpreter column is descriptive across release/backend changes; do not pool columns.
 
