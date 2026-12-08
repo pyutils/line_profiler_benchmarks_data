@@ -1,0 +1,156 @@
+{
+  "cells": [
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "id": "0424004ea26657de",
+      "python": 0,
+      "status": "running",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "a4bfe0ad2a3a1537",
+      "python": 0,
+      "status": "pending",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "config": {
+    "case_ids": {
+      "active_10": "5431d3e1a9b2e2e7270cd5484e449a0be06ffda462b116bf1cbdfda60e0e7316",
+      "active_100": "128edfd2768e628deee5431c0da519c4d9d66b9d9284591dfbacca4b648ad19f",
+      "active_1000": "bc0f8fbc3fca220cb9a7d736049adaaae79ab8b54081dc4fb1bdd201d557c75a",
+      "active_10000": "1922a462612ba47b22b2952f3cb91abb9aff36f5edf351c780fdd95885a27e87",
+      "dense_10": "5e7b943bd84388e85e63545543ba34bde44eb144e1f2fa44c4ed15ee88708d83",
+      "dense_100": "faaa73dc5965a611ee0dcdde71b61d7571b61365452207939de52cbc4a6d9fff",
+      "dense_1000": "3068e4308953564d7cbbe8bd4912123c99c47da411853aa8835201d1018fee45",
+      "dense_10000": "db93d82c91f9d9c1865e2fb6c571fbcf6cdc73697f65f84a61d117a927ab54ae",
+      "registered_10": "259f1b94f17ce4479537bd2981f29acee0bad0d5c4b8240b00b9274f81a5d9fe",
+      "registered_100": "aea94ab3a7fe029310e5169f8102c8410ade7cda5fe92c545afc889e77f2fb93",
+      "registered_1000": "383fb06c15228d01b987aa88dc4efc0d5068f042b4d058c52612d32bbeca2b0e",
+      "registered_10000": "5e4e9558a9312feed4f5b5ac48379df2663ca0b8c307c8f394b7b83ba9fdd294",
+      "selective_0": "e12897c885e71d38981de63368fed98a5b5bd005e16e4317a6790a1bebf98a12",
+      "selective_1": "319e256b4b376fd6d666c9c42f33c1aab722dffd557dadf0f611c9b02bed4413",
+      "selective_10": "50c1601a38f1e31ad764dbca8666e47268fa69e413f8fc831f70655c9984d4a7",
+      "selective_100": "bf1255cef5e630b9de15dea60a2fe3e2fd0c9719348d8b3704c8328d3aa42314",
+      "selective_50": "c6f578f3e1097b896dcf7c0701806020b8915dcf0a3960ea84a85aa62978f24f",
+      "sparse_10": "6c494861fc5bc6a60187457b5ea3565f77d8c01501e29edb138779b303b4f393",
+      "sparse_100": "2f30d9b70d925320c3d591183d3b4dbfecf51e9c1f05769a80002276ceeedd9b",
+      "sparse_1000": "fa4eb96f5d33f53a8beaf0719ff21290ec1294f6fc27d10aefb4bc08969977ff",
+      "sparse_10000": "ae8142eccea1b03171ea381d4bcc7b4e03e1612cec811de93436704d2d20b439"
+    },
+    "cases": [
+      "registered_10",
+      "registered_100",
+      "registered_1000",
+      "registered_10000",
+      "active_10",
+      "active_100",
+      "active_1000",
+      "active_10000",
+      "dense_10",
+      "dense_100",
+      "dense_1000",
+      "dense_10000",
+      "sparse_10",
+      "sparse_100",
+      "sparse_1000",
+      "sparse_10000",
+      "selective_0",
+      "selective_1",
+      "selective_10",
+      "selective_50",
+      "selective_100"
+    ],
+    "cython_version": "Cython==3.2.4",
+    "installer": "auto",
+    "samples": 7,
+    "scale": 1.0,
+    "setuptools_version": "setuptools==82.0.1",
+    "timeout": 180,
+    "warmups": 2,
+    "wheel_version": "wheel==0.46.3",
+    "with_cython": false
+  },
+  "created_utc": "2026-12-08T01:27:07.563379+00:00",
+  "id": "1781a1bea4cb44e09dc2856ea13a2d58",
+  "kind": "historical-campaign",
+  "machine": "toothbrush",
+  "pythons": [
+    {
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "Clang 22.1.3 ",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.13",
+        "python_build": [
+          "main",
+          "May  4 2026 21:09:13"
+        ]
+      },
+      "request": "3.13"
+    }
+  ],
+  "schema_version": 1,
+  "suite_id": "18842f85a735159572d01cd2896416fcd35318017da2c0fc7653208b80cf4492",
+  "targets": [
+    {
+      "commit_date": "2026-11-13T09:57:31-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "958d4a8dfa242f6c1d601bade6d493f9f466a518",
+      "revision": "958d4a8dfa242f6c1d601bade6d493f9f466a518"
+    },
+    {
+      "commit_date": "2026-12-07T15:51:05-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+      "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0"
+    }
+  ]
+}
