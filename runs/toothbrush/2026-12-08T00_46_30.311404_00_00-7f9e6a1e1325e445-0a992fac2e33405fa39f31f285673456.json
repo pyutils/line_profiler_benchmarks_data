@@ -1,0 +1,514 @@
+{
+  "cases": [
+    {
+      "backend": "monitoring",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "tight_loop",
+      "pairs": [
+        {
+          "control_ns": 3493558,
+          "profiled_ns": 12873547
+        },
+        {
+          "control_ns": 3633617,
+          "profiled_ns": 13481232
+        },
+        {
+          "control_ns": 4425367,
+          "profiled_ns": 17604892
+        },
+        {
+          "control_ns": 4115396,
+          "profiled_ns": 17827387
+        },
+        {
+          "control_ns": 4379713,
+          "profiled_ns": 14418190
+        },
+        {
+          "control_ns": 3298849,
+          "profiled_ns": 16355179
+        },
+        {
+          "control_ns": 3325752,
+          "profiled_ns": 11945578
+        }
+      ],
+      "status": "ok",
+      "timer": "used",
+      "units": 100000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "many_calls",
+      "pairs": [
+        {
+          "control_ns": 955850,
+          "profiled_ns": 2910311
+        },
+        {
+          "control_ns": 964976,
+          "profiled_ns": 3256584
+        },
+        {
+          "control_ns": 979611,
+          "profiled_ns": 3023403
+        },
+        {
+          "control_ns": 962197,
+          "profiled_ns": 2928940
+        },
+        {
+          "control_ns": 1029779,
+          "profiled_ns": 2941658
+        },
+        {
+          "control_ns": 973807,
+          "profiled_ns": 2913077
+        },
+        {
+          "control_ns": 924938,
+          "profiled_ns": 2911216
+        }
+      ],
+      "status": "ok",
+      "timer": "used",
+      "units": 20000,
+      "warnings": []
+    },
+    {
+      "backend": "monitoring",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "calls_unprofiled",
+      "pairs": [
+        {
+          "control_ns": 1756005,
+          "profiled_ns": 2261447
+        },
+        {
+          "control_ns": 1790356,
+          "profiled_ns": 1997711
+        },
+        {
+          "control_ns": 1761890,
+          "profiled_ns": 1982207
+        },
+        {
+          "control_ns": 1819826,
+          "profiled_ns": 1955485
+        },
+        {
+          "control_ns": 1787574,
+          "profiled_ns": 2177579
+        },
+        {
+          "control_ns": 1810338,
+          "profiled_ns": 1944325
+        },
+        {
+          "control_ns": 1764795,
+          "profiled_ns": 1927065
+        }
+      ],
+      "status": "ok",
+      "timer": "used",
+      "units": 1000,
+      "warnings": []
+    }
+  ],
+  "config": {
+    "backend": "monitoring",
+    "samples": 7,
+    "scale": 1.0,
+    "tsc": "auto",
+    "warmups": 2,
+    "wrap": "off"
+  },
+  "environment": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "architecture": "x86_64",
+    "compiler": "GCC 12.2.0",
+    "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+    "cpu_governor": "powersave",
+    "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+    "docker_base_id": "sha256:b6d51ad82c46b4f4e76f57068ccbda96ac35b92f9f571eaa2ffbf138eae99e36",
+    "docker_cpuset": null,
+    "execution": "docker",
+    "free_threaded_build": false,
+    "implementation": "CPython",
+    "kernel": "6.8.0-151-generic",
+    "logical_cpu_count": 16,
+    "os": "Linux",
+    "python": "3.14.10",
+    "python_build": [
+      "main",
+      "Dec  4 2026 22:32:02"
+    ]
+  },
+  "kind": "measurement",
+  "machine": "toothbrush",
+  "run_id": "0a992fac2e33405fa39f31f285673456",
+  "schema_version": 1,
+  "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+  "suite_version": "0.1.0",
+  "target": {
+    "build_toolchain": {
+      "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+      "recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "resolved_packages": [
+        "Cython==3.2.4",
+        "packaging==26.4",
+        "pip==25.3",
+        "setuptools==82.0.1",
+        "typing_extensions==4.16.0",
+        "wheel==0.46.3"
+      ]
+    },
+    "campaign_id": "50bfc28b99014236ae9c593734953532",
+    "container_image_id": "sha256:4dc9e19344238802248adbf91d193fdfdf2e826b327574abd322d4d6584534bf",
+    "fixture_build": "not-requested",
+    "installed_packages": [
+      "Cython==3.2.4",
+      "line_profiler @ file:///src",
+      "packaging==26.4",
+      "pip==25.3",
+      "setuptools==82.0.1",
+      "typing_extensions==4.16.0",
+      "wheel==0.46.3"
+    ],
+    "provenance": "built-from-git",
+    "ref": "HEAD",
+    "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0",
+    "version": "5.1.0"
+  },
+  "timestamp_utc": "2026-12-08T00:46:30.311404+00:00"
+}

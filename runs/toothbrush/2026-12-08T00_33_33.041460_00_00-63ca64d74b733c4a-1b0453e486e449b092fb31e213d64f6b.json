@@ -1,0 +1,553 @@
+{
+  "cases": [
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 100000,
+              "line": 6,
+              "observed": 100000,
+              "target": "tight"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "tight_loop",
+      "pairs": [
+        {
+          "control_ns": 2376329,
+          "profiled_ns": 61844184
+        },
+        {
+          "control_ns": 2411367,
+          "profiled_ns": 64850694
+        },
+        {
+          "control_ns": 2598594,
+          "profiled_ns": 64550507
+        },
+        {
+          "control_ns": 2519764,
+          "profiled_ns": 64119657
+        },
+        {
+          "control_ns": 2508702,
+          "profiled_ns": 63942431
+        },
+        {
+          "control_ns": 2453666,
+          "profiled_ns": 64435680
+        },
+        {
+          "control_ns": 2516452,
+          "profiled_ns": 62628965
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 100000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 20000,
+              "line": 11,
+              "observed": 20000,
+              "target": "leaf"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "many_calls",
+      "pairs": [
+        {
+          "control_ns": 1174409,
+          "profiled_ns": 12119058
+        },
+        {
+          "control_ns": 1226171,
+          "profiled_ns": 12491251
+        },
+        {
+          "control_ns": 1220363,
+          "profiled_ns": 12206618
+        },
+        {
+          "control_ns": 1263262,
+          "profiled_ns": 11975132
+        },
+        {
+          "control_ns": 1216440,
+          "profiled_ns": 12170311
+        },
+        {
+          "control_ns": 1225882,
+          "profiled_ns": 12030404
+        },
+        {
+          "control_ns": 1218480,
+          "profiled_ns": 12108153
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 20000,
+      "warnings": []
+    },
+    {
+      "backend": "legacy",
+      "checks": [
+        {
+          "sample": -2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": -1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 0,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 1,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 2,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 3,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 4,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 5,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        },
+        {
+          "sample": 6,
+          "targets": [
+            {
+              "expected": 1000,
+              "line": 22,
+              "observed": 1000,
+              "target": "outer"
+            }
+          ]
+        }
+      ],
+      "family": "sync",
+      "name": "calls_unprofiled",
+      "pairs": [
+        {
+          "control_ns": 2020157,
+          "profiled_ns": 14559293
+        },
+        {
+          "control_ns": 1955890,
+          "profiled_ns": 14732395
+        },
+        {
+          "control_ns": 1950820,
+          "profiled_ns": 14487002
+        },
+        {
+          "control_ns": 1962934,
+          "profiled_ns": 14485492
+        },
+        {
+          "control_ns": 1927092,
+          "profiled_ns": 13955375
+        },
+        {
+          "control_ns": 1828972,
+          "profiled_ns": 13859380
+        },
+        {
+          "control_ns": 1944714,
+          "profiled_ns": 14554008
+        }
+      ],
+      "status": "ok",
+      "timer": "not implemented",
+      "units": 1000,
+      "warnings": []
+    }
+  ],
+  "config": {
+    "backend": "legacy",
+    "samples": 7,
+    "scale": 1.0,
+    "tsc": "auto",
+    "warmups": 2,
+    "wrap": "off"
+  },
+  "environment": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "architecture": "x86_64",
+    "compiler": "GCC 8.3.0",
+    "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+    "cpu_governor": "powersave",
+    "docker_base": "python@sha256:56ba32a1c5aa030914cc957f1c9fe58d9d462bdf89a1e5f2b4dbdda68085327e",
+    "docker_base_id": "sha256:6a16f0d6824577f4295aa0324e581796320c0fd4ad7f9b801698b2ac5e1baf5d",
+    "docker_cpuset": null,
+    "execution": "docker",
+    "free_threaded_build": false,
+    "implementation": "CPython",
+    "kernel": "6.8.0-151-generic",
+    "logical_cpu_count": 16,
+    "os": "Linux",
+    "python": "3.6.15",
+    "python_build": [
+      "default",
+      "Dec 21 2021 12:20:05"
+    ]
+  },
+  "kind": "measurement",
+  "machine": "toothbrush",
+  "run_id": "1b0453e486e449b092fb31e213d64f6b",
+  "schema_version": 1,
+  "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+  "suite_version": "0.1.0",
+  "target": {
+    "build_toolchain": {
+      "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+      "recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "resolved_packages": [
+        "Cython==0.29.37",
+        "Pygments==2.14.0",
+        "backcall==0.2.0",
+        "cmake==3.22.6",
+        "decorator==5.1.1",
+        "distro==1.9.0",
+        "ipython-genutils==0.2.0",
+        "ipython==7.16.3",
+        "jedi==0.17.2",
+        "ninja==1.11.1",
+        "packaging==21.3",
+        "parso==0.7.1",
+        "pexpect==4.9.0",
+        "pickleshare==0.7.5",
+        "pip==21.3.1",
+        "prompt-toolkit==3.0.36",
+        "ptyprocess==0.7.0",
+        "pyparsing==3.1.4",
+        "scikit-build==0.15.0",
+        "setuptools==59.6.0",
+        "six==1.17.0",
+        "traitlets==4.3.3",
+        "wcwidth==0.2.14",
+        "wheel==0.37.1"
+      ]
+    },
+    "campaign_id": "50bfc28b99014236ae9c593734953532",
+    "container_image_id": "sha256:d5a5f211a6e27e82a3b44ba98f8782f2238caca8a81e7c4604b55fa9a5cabba3",
+    "fixture_build": "not-requested",
+    "installed_packages": [
+      "backcall==0.2.0",
+      "cmake==3.22.6",
+      "Cython==0.29.37",
+      "decorator==5.1.1",
+      "distro==1.9.0",
+      "ipython==7.16.3",
+      "ipython-genutils==0.2.0",
+      "jedi==0.17.2",
+      "line-profiler @ file:///src",
+      "ninja==1.11.1",
+      "packaging==21.3",
+      "parso==0.7.1",
+      "pexpect==4.9.0",
+      "pickleshare==0.7.5",
+      "pip==21.3.1",
+      "prompt-toolkit==3.0.36",
+      "ptyprocess==0.7.0",
+      "Pygments==2.14.0",
+      "pyparsing==3.1.4",
+      "scikit-build==0.15.0",
+      "setuptools==59.6.0",
+      "six==1.17.0",
+      "traitlets==4.3.3",
+      "wcwidth==0.2.14",
+      "wheel==0.37.1"
+    ],
+    "provenance": "built-from-git",
+    "ref": "v3.3.1",
+    "revision": "63ca64d74b733c4aab034512e8f5e64c3c52f92d",
+    "version": "3.3.1"
+  },
+  "timestamp_utc": "2026-12-08T00:33:33.041460+00:00"
+}

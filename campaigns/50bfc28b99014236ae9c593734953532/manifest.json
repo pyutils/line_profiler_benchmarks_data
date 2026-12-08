@@ -1,0 +1,2843 @@
+{
+  "cells": [
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_31_46.053148_00_00-bfd708c7b41dc30a-67648a46362a464585e8b43d08e6f09e.json",
+      "id": "d8b57998445d02ee",
+      "python": 0,
+      "run_id": "67648a46362a464585e8b43d08e6f09e",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_32_03.236631_00_00-bfd708c7b41dc30a-cbabed522bf14600a851aad2829538c6.json",
+      "id": "2d4949e76d724481",
+      "python": 1,
+      "run_id": "cbabed522bf14600a851aad2829538c6",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_32_22.091188_00_00-bfd708c7b41dc30a-25760aeba80e4290869ac22eb58f31db.json",
+      "id": "b0fbc51e0105d311",
+      "python": 2,
+      "run_id": "25760aeba80e4290869ac22eb58f31db",
+      "status": "measured",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "b47c8a39addfb383",
+      "python": 3,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "d68020017aaf59c2",
+      "python": 4,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "54471e31d58e8616",
+      "python": 5,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "c7fed7304a89b10b",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "43efa1b64c3c4200",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "466ec1bec3399ddb",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 0,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_32_33.145935_00_00-13233263b6a7225f-33c95186e6354652a5a9df1b64663895.json",
+      "id": "65d89b6b6ee5a2f0",
+      "python": 0,
+      "run_id": "33c95186e6354652a5a9df1b64663895",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_32_45.279118_00_00-13233263b6a7225f-11b06509795f4afaa973d6e87ef46cf6.json",
+      "id": "36eec667c328f417",
+      "python": 1,
+      "run_id": "11b06509795f4afaa973d6e87ef46cf6",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_32_59.029004_00_00-13233263b6a7225f-33910817276a4765a282d5af91cf4340.json",
+      "id": "d179feb0f06bd47d",
+      "python": 2,
+      "run_id": "33910817276a4765a282d5af91cf4340",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_33_22.304804_00_00-13233263b6a7225f-268ddc745cb94375b849ec43d77cf6bb.json",
+      "id": "3e820226cac9cfe2",
+      "python": 3,
+      "run_id": "268ddc745cb94375b849ec43d77cf6bb",
+      "status": "measured",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "527eff097eb640fe",
+      "python": 4,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "434461ccc8bdff5c",
+      "python": 5,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "a37c55312425350c",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "f3dabcb42b545884",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "3edaebfac06ffc87",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 1,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_33_33.041460_00_00-63ca64d74b733c4a-1b0453e486e449b092fb31e213d64f6b.json",
+      "id": "9531086df46d5c8f",
+      "python": 0,
+      "run_id": "1b0453e486e449b092fb31e213d64f6b",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_33_44.501089_00_00-63ca64d74b733c4a-42efe998cf444bd48a994fd5729ece1f.json",
+      "id": "0ce74c742fa70541",
+      "python": 1,
+      "run_id": "42efe998cf444bd48a994fd5729ece1f",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_33_57.343637_00_00-63ca64d74b733c4a-515bf97745f04981994cd19862a30550.json",
+      "id": "2a5aaf7695a8880f",
+      "python": 2,
+      "run_id": "515bf97745f04981994cd19862a30550",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_34_08.699636_00_00-63ca64d74b733c4a-84b260f263014f758ef071ef27c6d2fa.json",
+      "id": "c4d890bd7ca762ae",
+      "python": 3,
+      "run_id": "84b260f263014f758ef071ef27c6d2fa",
+      "status": "measured",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "0842d3a5b0ecc1b8",
+      "python": 4,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "a4e8440b8c37858f",
+      "python": 5,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "40e9efec78144c84",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "689108e9b8d6f67a",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "ec86a0d523548264",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 2,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_34_18.845106_00_00-febde44a6b7a48ff-e6f88c9b944e41328dbc3f8619947d0c.json",
+      "id": "7794a80a685dce05",
+      "python": 0,
+      "run_id": "e6f88c9b944e41328dbc3f8619947d0c",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_34_30.050252_00_00-febde44a6b7a48ff-960abad73fea4e36adb7487a80ee6c49.json",
+      "id": "ee1dd6f8aeb720b5",
+      "python": 1,
+      "run_id": "960abad73fea4e36adb7487a80ee6c49",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_34_41.495746_00_00-febde44a6b7a48ff-875ebe0ae87245918ee1373e72bb4d70.json",
+      "id": "356a2e3f6bb90ea3",
+      "python": 2,
+      "run_id": "875ebe0ae87245918ee1373e72bb4d70",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_34_52.577160_00_00-febde44a6b7a48ff-2e67e99a9f9d4e8395953e999679ead3.json",
+      "id": "4d004607a0f24d1a",
+      "python": 3,
+      "run_id": "2e67e99a9f9d4e8395953e999679ead3",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_13.682701_00_00-febde44a6b7a48ff-1df1a4f5328c4adab1ae6286b541b54a.json",
+      "id": "7ac2f66e57e53310",
+      "python": 4,
+      "run_id": "1df1a4f5328c4adab1ae6286b541b54a",
+      "status": "measured",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "d05ad4d1e38d0213",
+      "python": 5,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "0b51843fe2dc88aa",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "4bb650c83543e696",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "d12765fbbcf14dde",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 3,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_22.562505_00_00-8788d13151081abb-181b3446c9d14ae1a2ee15e26b577614.json",
+      "id": "dd38ed6110de9e91",
+      "python": 0,
+      "run_id": "181b3446c9d14ae1a2ee15e26b577614",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_29.567209_00_00-8788d13151081abb-7521a31f55714f25b3b7bb96dddb94cf.json",
+      "id": "a48e8cc2f0273f4e",
+      "python": 1,
+      "run_id": "7521a31f55714f25b3b7bb96dddb94cf",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_35.686665_00_00-8788d13151081abb-caa641ff44c24e9c850eb3a602ba2b18.json",
+      "id": "1e26706ea158f1c6",
+      "python": 2,
+      "run_id": "caa641ff44c24e9c850eb3a602ba2b18",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_41.779491_00_00-8788d13151081abb-c64e9d8eaec545cca3373b7efc880fd2.json",
+      "id": "410b000c3b38a6f6",
+      "python": 3,
+      "run_id": "c64e9d8eaec545cca3373b7efc880fd2",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37",
+          "scikit-build==0.15.0",
+          "cmake==3.22.6",
+          "ninja==1.11.1"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_35_48.051087_00_00-8788d13151081abb-54d98f5f0a074a048e8c49e4463ed4ca.json",
+      "id": "816ee009caf3fd8f",
+      "python": 4,
+      "run_id": "54d98f5f0a074a048e8c49e4463ed4ca",
+      "status": "measured",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "2812bcc67fbe0f81",
+      "python": 5,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "87aaf5f28f72d20a",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "c2464ac811b5035f",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "1df3ec2329a1c6bc",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 4,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_36_02.780252_00_00-6ffb10d91d7621b7-10787dda33004ea0929299f1ce627d3e.json",
+      "id": "a0afb843a5fc50b5",
+      "python": 0,
+      "run_id": "10787dda33004ea0929299f1ce627d3e",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_36_17.309228_00_00-6ffb10d91d7621b7-d29350f71a674e8c80b04292e9d8e63e.json",
+      "id": "b62aebfb198b2c7b",
+      "python": 1,
+      "run_id": "d29350f71a674e8c80b04292e9d8e63e",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_36_31.774799_00_00-6ffb10d91d7621b7-d4e06c3dc67c46f28ab4805e129f6081.json",
+      "id": "b6aa7bbae9c66f8c",
+      "python": 2,
+      "run_id": "d4e06c3dc67c46f28ab4805e129f6081",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_36_45.077026_00_00-6ffb10d91d7621b7-aa3929085eab489fbd6b91601ec7b7de.json",
+      "id": "9ed79c6b0305b4e6",
+      "python": 3,
+      "run_id": "aa3929085eab489fbd6b91601ec7b7de",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_36_58.580537_00_00-6ffb10d91d7621b7-9a4a955e8610487288f6df144d6bc1ba.json",
+      "id": "56a439161afbebe0",
+      "python": 4,
+      "run_id": "9a4a955e8610487288f6df144d6bc1ba",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==68.2.2",
+          "wheel==0.41.3",
+          "Cython==0.29.37"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_37_12.283447_00_00-6ffb10d91d7621b7-cb60068153574d19bf9b4897905b1268.json",
+      "id": "8d6c9138706e0290",
+      "python": 5,
+      "run_id": "cb60068153574d19bf9b4897905b1268",
+      "status": "measured",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "17474e2feb0080b5",
+      "python": 6,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "26b3cab3cab5e47a",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "9dc275176fe536b1",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 5,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "21.3.1",
+        "requirements": [
+          "setuptools==59.6.0",
+          "wheel==0.37.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_37_28.124361_00_00-c7153566214372d7-116b29f34b9342c5888bf6706092724f.json",
+      "id": "4ba73f20f004af3c",
+      "python": 0,
+      "run_id": "116b29f34b9342c5888bf6706092724f",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "24.0",
+        "requirements": [
+          "setuptools==67.8.0",
+          "wheel==0.42.0",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_37_44.439851_00_00-c7153566214372d7-7a19cb14edca43ac9c53c9dea730222f.json",
+      "id": "b7f4e6f1e007b4e7",
+      "python": 1,
+      "run_id": "7a19cb14edca43ac9c53c9dea730222f",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==75.3.2",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_38_00.818874_00_00-c7153566214372d7-77549f32875e4b42a47fe1ac2ec896b3.json",
+      "id": "237cabb8dadcd37e",
+      "python": 2,
+      "run_id": "77549f32875e4b42a47fe1ac2ec896b3",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==80.9.0",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_38_17.735155_00_00-c7153566214372d7-0b82862ba46d4a09954ea20112e54f5d.json",
+      "id": "840e08694b95ff41",
+      "python": 3,
+      "run_id": "0b82862ba46d4a09954ea20112e54f5d",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_38_33.415776_00_00-c7153566214372d7-0bfabe07bad84f129d91b8146c354582.json",
+      "id": "6f07a046344cd3cd",
+      "python": 4,
+      "run_id": "0bfabe07bad84f129d91b8146c354582",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_38_49.573350_00_00-c7153566214372d7-9727a40789d44601ac9da8ce3e006c9d.json",
+      "id": "956d01508b7cafdb",
+      "python": 5,
+      "run_id": "9727a40789d44601ac9da8ce3e006c9d",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_06.039898_00_00-c7153566214372d7-2bc8c4999d2a4ccf925ee03b7c4b947a.json",
+      "id": "c6c8b29ab91dc0ca",
+      "python": 6,
+      "run_id": "2bc8c4999d2a4ccf925ee03b7c4b947a",
+      "status": "measured",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "ebc9d0dc4816c512",
+      "python": 7,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "05ea31e65bef803d",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 6,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "0ff974bd56e63070",
+      "python": 0,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "c3cf1583e774caeb",
+      "python": 1,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==75.3.2",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_17.490393_00_00-a646bf0f9ab3d152-a69820e0b0c240c3a9c288aa69510688.json",
+      "id": "17a15fd16a60930a",
+      "python": 2,
+      "run_id": "a69820e0b0c240c3a9c288aa69510688",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==80.9.0",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_28.067631_00_00-a646bf0f9ab3d152-45f2d949aa3c4e399717e3896a99303c.json",
+      "id": "b1d07176bae838a4",
+      "python": 3,
+      "run_id": "45f2d949aa3c4e399717e3896a99303c",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_37.959059_00_00-a646bf0f9ab3d152-94337c51d6414c979110707662f364e0.json",
+      "id": "215f7199edc6c4c3",
+      "python": 4,
+      "run_id": "94337c51d6414c979110707662f364e0",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_47.422331_00_00-a646bf0f9ab3d152-3bbd88ed4b9d49b28c0a011d559b7461.json",
+      "id": "87ef531ba7a3e2f7",
+      "python": 5,
+      "run_id": "3bbd88ed4b9d49b28c0a011d559b7461",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_39_57.245528_00_00-a646bf0f9ab3d152-f65d3a0489b6481f8f7239f1ef267b97.json",
+      "id": "8148fa8f983c4e8d",
+      "python": 6,
+      "run_id": "f65d3a0489b6481f8f7239f1ef267b97",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_40_12.726808_00_00-a646bf0f9ab3d152-9dcdcbc9d9df47e09c9ef65feab84281.json",
+      "id": "ba881768276aafe2",
+      "python": 7,
+      "run_id": "9dcdcbc9d9df47e09c9ef65feab84281",
+      "status": "measured",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "39ee148dbf3873c8",
+      "python": 8,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 7,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "d2dd21f4d76dfae1",
+      "python": 0,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "4eef31faaaf45f4d",
+      "python": 1,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==75.3.2",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_40_28.915993_00_00-8929fcd3c7cfe70d-6f75af3824374c40acfd3e0efc0f91ac.json",
+      "id": "9d41401bedefd139",
+      "python": 2,
+      "run_id": "6f75af3824374c40acfd3e0efc0f91ac",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.0.1",
+        "requirements": [
+          "setuptools==80.9.0",
+          "wheel==0.45.1",
+          "Cython==3.0.12"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_40_45.310766_00_00-8929fcd3c7cfe70d-16844ff478a442209ee6ba67b18f77a8.json",
+      "id": "e5e0047445200d6e",
+      "python": 3,
+      "run_id": "16844ff478a442209ee6ba67b18f77a8",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_40_59.104524_00_00-8929fcd3c7cfe70d-91dc417c77a743a38bdaaf414a9d7859.json",
+      "id": "7cb2370346e92ffc",
+      "python": 4,
+      "run_id": "91dc417c77a743a38bdaaf414a9d7859",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_41_12.806640_00_00-8929fcd3c7cfe70d-02bae5f1a18d40f88ba514d2af3cb921.json",
+      "id": "a867a56a7615d329",
+      "python": 5,
+      "run_id": "02bae5f1a18d40f88ba514d2af3cb921",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_41_26.068773_00_00-8929fcd3c7cfe70d-4629c6b970894d27906d16b78ff3300b.json",
+      "id": "1aab9cc25d479ad1",
+      "python": 6,
+      "run_id": "4629c6b970894d27906d16b78ff3300b",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_41_41.473650_00_00-8929fcd3c7cfe70d-fe64cb021d754f4f827a6fc44da80d01.json",
+      "id": "11f9c7b0bf099467",
+      "python": 7,
+      "run_id": "fe64cb021d754f4f827a6fc44da80d01",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_42_04.167659_00_00-8929fcd3c7cfe70d-859a84e1289a4db98b0cfaec8afedc22.json",
+      "id": "7c7e4d0d03a21e54",
+      "python": 8,
+      "run_id": "859a84e1289a4db98b0cfaec8afedc22",
+      "status": "measured",
+      "target": 8,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "b35676087fb56403",
+      "python": 0,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "6793dab076d1d075",
+      "python": 1,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "020088e091c78ba5",
+      "python": 2,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "618464e39c0fb721",
+      "python": 3,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_42_18.740616_00_00-d3400d7f458bc1e1-5cc5431f6c0a46a18d0bbf1366c40e97.json",
+      "id": "362442f9a860e1b3",
+      "python": 4,
+      "run_id": "5cc5431f6c0a46a18d0bbf1366c40e97",
+      "status": "measured",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_42_31.973895_00_00-d3400d7f458bc1e1-e40b8ccad4cc4642821dbb49e6b92593.json",
+      "id": "56f589c2ed25eedf",
+      "python": 5,
+      "run_id": "e40b8ccad4cc4642821dbb49e6b92593",
+      "status": "measured",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_42_45.427076_00_00-d3400d7f458bc1e1-c0707e89adbb4ef2b28fb37abaa8f41a.json",
+      "id": "4dcb1efbc4344cd3",
+      "python": 6,
+      "run_id": "c0707e89adbb4ef2b28fb37abaa8f41a",
+      "status": "measured",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_42_59.768803_00_00-d3400d7f458bc1e1-d014c189422549a8b97895054b64870a.json",
+      "id": "25c056e42b3f8d2d",
+      "python": 7,
+      "run_id": "d014c189422549a8b97895054b64870a",
+      "status": "measured",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_43_13.773686_00_00-d3400d7f458bc1e1-a7d2aaaca9e44bd8b9a03743933504b6.json",
+      "id": "e0b2218f570539f6",
+      "python": 8,
+      "run_id": "a7d2aaaca9e44bd8b9a03743933504b6",
+      "status": "measured",
+      "target": 9,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "0424004ea26657de",
+      "python": 0,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "8ce4b4f2f29a0fe6",
+      "python": 1,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "9844d223ba106dd5",
+      "python": 2,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "978c3b24b0d98997",
+      "python": 3,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_43_31.439758_00_00-958d4a8dfa242f6c-83a7f7007fd3434e807cbff525b1b9b4.json",
+      "id": "71f4c60226b67b9c",
+      "python": 4,
+      "run_id": "83a7f7007fd3434e807cbff525b1b9b4",
+      "status": "measured",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_43_50.399534_00_00-958d4a8dfa242f6c-e3c51615214f45ed9b179f6dfc7efbac.json",
+      "id": "944bcc9ecf1d4593",
+      "python": 5,
+      "run_id": "e3c51615214f45ed9b179f6dfc7efbac",
+      "status": "measured",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_44_12.238808_00_00-958d4a8dfa242f6c-f5d7db56e4dc40c9939e65445a94eef7.json",
+      "id": "fecac5e03001e1f5",
+      "python": 6,
+      "run_id": "f5d7db56e4dc40c9939e65445a94eef7",
+      "status": "measured",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_44_36.355821_00_00-958d4a8dfa242f6c-7717494e64d44b849dd64fbf20683f95.json",
+      "id": "921a1f1b53d73813",
+      "python": 7,
+      "run_id": "7717494e64d44b849dd64fbf20683f95",
+      "status": "measured",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_44_59.515277_00_00-958d4a8dfa242f6c-e13a796c7a0f49d6af2bf4e51fa6739b.json",
+      "id": "16442bed99dec9eb",
+      "python": 8,
+      "run_id": "e13a796c7a0f49d6af2bf4e51fa6739b",
+      "status": "measured",
+      "target": 10,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "a4bfe0ad2a3a1537",
+      "python": 0,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "7bb8d6262ba2f267",
+      "python": 1,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "b4c03b30be69ffd6",
+      "python": 2,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 0,
+      "backend": "auto",
+      "id": "4d2f3a4a7ad1b4a2",
+      "python": 3,
+      "reason": "Python minor not listed in target release classifiers (not proof of incompatibility)",
+      "status": "not-selected",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_45_19.521114_00_00-7f9e6a1e1325e445-2d9146a649d246bea01c6fe861e58882.json",
+      "id": "d51aa427b4ceb29f",
+      "python": 4,
+      "run_id": "2d9146a649d246bea01c6fe861e58882",
+      "status": "measured",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_45_39.732111_00_00-7f9e6a1e1325e445-26dfab303b014903a3fc39088bc9824e.json",
+      "id": "cacb2bdbaf743b01",
+      "python": 5,
+      "run_id": "26dfab303b014903a3fc39088bc9824e",
+      "status": "measured",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_45_57.593954_00_00-7f9e6a1e1325e445-2bc9ba21538942c8bf56dc9868897e16.json",
+      "id": "7df28bf0d87cadad",
+      "python": 6,
+      "run_id": "2bc9ba21538942c8bf56dc9868897e16",
+      "status": "measured",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_46_13.814580_00_00-7f9e6a1e1325e445-9379e41b885d4dea80626dc8bf379ab1.json",
+      "id": "61480ace24935f37",
+      "python": 7,
+      "run_id": "9379e41b885d4dea80626dc8bf379ab1",
+      "status": "measured",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    },
+    {
+      "attempts": 1,
+      "backend": "auto",
+      "build_recipe": {
+        "pip": "25.3",
+        "requirements": [
+          "setuptools==82.0.1",
+          "wheel==0.46.3",
+          "Cython==3.2.4"
+        ]
+      },
+      "counts": {
+        "error": 0,
+        "invalid": 0,
+        "ok": 3,
+        "skipped": 0
+      },
+      "fixture_build": "not-requested",
+      "history_path": "toothbrush/2026-12-08T00_46_30.311404_00_00-7f9e6a1e1325e445-0a992fac2e33405fa39f31f285673456.json",
+      "id": "af2f85ef66a36922",
+      "python": 8,
+      "run_id": "0a992fac2e33405fa39f31f285673456",
+      "status": "measured",
+      "target": 11,
+      "tsc": "auto",
+      "wrap": "off"
+    }
+  ],
+  "config": {
+    "cases": [
+      "tight_loop",
+      "many_calls",
+      "calls_unprofiled"
+    ],
+    "dockerfile_sha256": "3ffe6dc33f2c698a2e1188be5c9aaf059ab0c816c24d40f7765fa4227da640c8",
+    "execution": "docker",
+    "samples": 7,
+    "scale": 1.0,
+    "timeout": 180,
+    "warmups": 2,
+    "with_cython": false
+  },
+  "created_utc": "2026-12-08T00:30:10.196534+00:00",
+  "id": "50bfc28b99014236ae9c593734953532",
+  "kind": "historical-campaign",
+  "machine": "toothbrush",
+  "pythons": [
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 8.3.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:56ba32a1c5aa030914cc957f1c9fe58d9d462bdf89a1e5f2b4dbdda68085327e",
+        "docker_base_id": "sha256:6a16f0d6824577f4295aa0324e581796320c0fd4ad7f9b801698b2ac5e1baf5d",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.6.15",
+        "python_build": [
+          "default",
+          "Dec 21 2021 12:20:05"
+        ]
+      },
+      "image_digest": "python@sha256:56ba32a1c5aa030914cc957f1c9fe58d9d462bdf89a1e5f2b4dbdda68085327e",
+      "image_id": "sha256:6a16f0d6824577f4295aa0324e581796320c0fd4ad7f9b801698b2ac5e1baf5d",
+      "image_ref": "python:3.6.15-buster",
+      "request": "3.6"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 10.2.1 20210110",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:f36f6fe9ddb2622aab9803944cbe7e2bc50be75d624a081f7895e60e7c6b7f0a",
+        "docker_base_id": "sha256:db1238b04cccbbd9feb8398d29e8efcd98f02b7912b7e308dea9d1cca63392ce",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.7.17",
+        "python_build": [
+          "default",
+          "Sep 20 2023 12:06:51"
+        ]
+      },
+      "image_digest": "python@sha256:f36f6fe9ddb2622aab9803944cbe7e2bc50be75d624a081f7895e60e7c6b7f0a",
+      "image_id": "sha256:db1238b04cccbbd9feb8398d29e8efcd98f02b7912b7e308dea9d1cca63392ce",
+      "image_ref": "python:3.7.17-bullseye",
+      "request": "3.7"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c",
+        "docker_base_id": "sha256:3ea6eaad4f175bd42f39dae10098b1820ee522628ff04670b3ac8b89fe00c1c8",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.8.20",
+        "python_build": [
+          "default",
+          "Sep 27 2024 06:05:08"
+        ]
+      },
+      "image_digest": "python@sha256:d411270700143fa2683cc8264d9fa5d3279fd3b6afff62ae81ea2f9d070e390c",
+      "image_id": "sha256:3ea6eaad4f175bd42f39dae10098b1820ee522628ff04670b3ac8b89fe00c1c8",
+      "image_ref": "python:3.8.20-bookworm",
+      "request": "3.8"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:ff12c273af1e1814efcd8dfdefe16a70a4d901afe94dce721ffed8a34176f285",
+        "docker_base_id": "sha256:894dd9cb78e93e3c9ef81902619dcda7aeb78ef721ef92abcea9297eea7b293b",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.9.25",
+        "python_build": [
+          "main",
+          "Oct 31 2025 23:17:09"
+        ]
+      },
+      "image_digest": "python@sha256:ff12c273af1e1814efcd8dfdefe16a70a4d901afe94dce721ffed8a34176f285",
+      "image_id": "sha256:894dd9cb78e93e3c9ef81902619dcda7aeb78ef721ef92abcea9297eea7b293b",
+      "image_ref": "python:3.9.25-bookworm",
+      "request": "3.9"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+        "docker_base_id": "sha256:6fd6ebbd05fc4cf5dc3a789c47e42f4d787cb9c90fe5d29835875a934680271d",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.10.22",
+        "python_build": [
+          "main",
+          "Oct  6 2026 04:43:19"
+        ]
+      },
+      "image_digest": "python@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8",
+      "image_id": "sha256:6fd6ebbd05fc4cf5dc3a789c47e42f4d787cb9c90fe5d29835875a934680271d",
+      "image_ref": "python:3.10-bookworm",
+      "request": "3.10"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+        "docker_base_id": "sha256:8d05063b401a70ae7ef4c5f6ce1ecdff6ae33dacb476cbca070302ce28ffcd9a",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.11.18",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:35:41"
+        ]
+      },
+      "image_digest": "python@sha256:44a0a52367a650db49c0a09d2ecf3abf3940061538a3ec6ae456ba251bd3b149",
+      "image_id": "sha256:8d05063b401a70ae7ef4c5f6ce1ecdff6ae33dacb476cbca070302ce28ffcd9a",
+      "image_ref": "python:3.11-bookworm",
+      "request": "3.11"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+        "docker_base_id": "sha256:e42e087de056a377bf5a86d7232f81772108ed6a277ec716e7903617be331eb1",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.12.16",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:30"
+        ]
+      },
+      "image_digest": "python@sha256:d1f53c761efb83cc3c238a8ee02e85384c7482f2b282fcbc817e5a38e3d55cd7",
+      "image_id": "sha256:e42e087de056a377bf5a86d7232f81772108ed6a277ec716e7903617be331eb1",
+      "image_ref": "python:3.12-bookworm",
+      "request": "3.12"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+        "docker_base_id": "sha256:023749eb80f06ed92111cc4644e9414945e7f0207fc9500a4103427a74fb1d98",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.13.18",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:15"
+        ]
+      },
+      "image_digest": "python@sha256:24350ce1cdf71fde4eb3d42047cb2e822b461d9ec32308138e0fec7d450c4135",
+      "image_id": "sha256:023749eb80f06ed92111cc4644e9414945e7f0207fc9500a4103427a74fb1d98",
+      "image_ref": "python:3.13-bookworm",
+      "request": "3.13"
+    },
+    {
+      "cpuset": null,
+      "environment": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "architecture": "x86_64",
+        "compiler": "GCC 12.2.0",
+        "cpu": "11th Gen Intel(R) Core(TM) i9-11900K @ 3.50GHz",
+        "cpu_governor": "powersave",
+        "docker_base": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+        "docker_base_id": "sha256:b6d51ad82c46b4f4e76f57068ccbda96ac35b92f9f571eaa2ffbf138eae99e36",
+        "docker_cpuset": null,
+        "execution": "docker",
+        "free_threaded_build": false,
+        "implementation": "CPython",
+        "kernel": "6.8.0-151-generic",
+        "logical_cpu_count": 16,
+        "os": "Linux",
+        "python": "3.14.10",
+        "python_build": [
+          "main",
+          "Dec  4 2026 22:32:02"
+        ]
+      },
+      "image_digest": "python@sha256:13a57226943464d23f343a209504f1c2771d497f23b3306c3eda85ec214ac9ca",
+      "image_id": "sha256:b6d51ad82c46b4f4e76f57068ccbda96ac35b92f9f571eaa2ffbf138eae99e36",
+      "image_ref": "python:3.14-bookworm",
+      "request": "3.14"
+    }
+  ],
+  "schema_version": 1,
+  "suite_id": "c242cced8c7a09f623b053fddd7aace1cc88cbc9582a42f313d1c156ebc3f6df",
+  "targets": [
+    {
+      "commit_date": "2020-01-12T15:51:13-05:00",
+      "declared_python": [
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8"
+      ],
+      "kind": "release",
+      "ref": "3.0.2",
+      "revision": "bfd708c7b41dc30ad094aef17480bdbbf6914792"
+    },
+    {
+      "commit_date": "2021-04-30T15:07:31-04:00",
+      "declared_python": [
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9"
+      ],
+      "kind": "release",
+      "ref": "3.2.5",
+      "revision": "13233263b6a7225f3951af3728046f7354db9fb0"
+    },
+    {
+      "commit_date": "2021-09-24T01:03:44-04:00",
+      "declared_python": [
+        "3.5",
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9"
+      ],
+      "kind": "release",
+      "ref": "v3.3.1",
+      "revision": "63ca64d74b733c4aab034512e8f5e64c3c52f92d"
+    },
+    {
+      "commit_date": "2021-12-29T17:15:46-05:00",
+      "declared_python": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10"
+      ],
+      "kind": "release",
+      "ref": "v3.4.0",
+      "revision": "febde44a6b7a48ff046d4efbaca5e77dbaf99d33"
+    },
+    {
+      "commit_date": "2022-04-01T03:21:30-04:00",
+      "declared_python": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10"
+      ],
+      "kind": "release",
+      "ref": "v3.5.1",
+      "revision": "8788d13151081abbcbf1bb24a58306c8205e6b0a"
+    },
+    {
+      "commit_date": "2023-03-03T19:13:02-05:00",
+      "declared_python": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11"
+      ],
+      "kind": "release",
+      "ref": "v4.0.3",
+      "revision": "6ffb10d91d7621b7ef9c0d0ce4163f7ce67b780c"
+    },
+    {
+      "commit_date": "2024-04-28T16:38:10-04:00",
+      "declared_python": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12"
+      ],
+      "kind": "release",
+      "ref": "v4.1.3",
+      "revision": "c7153566214372d74b7b110edd80e1622734d5f7"
+    },
+    {
+      "commit_date": "2024-10-12T11:44:44-04:00",
+      "declared_python": [
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13"
+      ],
+      "kind": "release",
+      "ref": "v4.2.0",
+      "revision": "a646bf0f9ab3d15264a1be14d0d4ee6894966f6a"
+    },
+    {
+      "commit_date": "2026-02-18T09:33:56-05:00",
+      "declared_python": [
+        "3.8",
+        "3.9",
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14"
+      ],
+      "kind": "release",
+      "ref": "v5.0.2",
+      "revision": "8929fcd3c7cfe70d146f43c5aa5459ae57265c44"
+    },
+    {
+      "commit_date": "2026-10-18T17:38:36-04:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "release",
+      "ref": "v5.1.0",
+      "revision": "d3400d7f458bc1e1f172145e6dfa973b89034f23"
+    },
+    {
+      "commit_date": "2026-11-13T09:57:31-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "958d4a8dfa242f6c1d601bade6d493f9f466a518",
+      "revision": "958d4a8dfa242f6c1d601bade6d493f9f466a518"
+    },
+    {
+      "commit_date": "2026-12-07T15:51:05-05:00",
+      "declared_python": [
+        "3.10",
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "kind": "revision",
+      "ref": "HEAD",
+      "revision": "7f9e6a1e1325e4450ffdedeb10cb2afb5f5aade0"
+    }
+  ]
+}
