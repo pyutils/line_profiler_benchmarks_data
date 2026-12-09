@@ -1,0 +1,13 @@
+* text=auto
+
+# Immutable records and structured metadata: resolve concurrent edits explicitly.
+/runs/**/*.json       -merge
+/campaigns/**/*.json  -merge
+/reported/**/*.json   -merge
+/machines/**/*.json   -merge
+/baselines/**/*.json  -merge
+
+# Derived artifacts: regenerate rather than combine competing outputs.
+/reports/**           -merge
+
+# Keep default text merging for README and ignore rules (order can matter).
